@@ -1,0 +1,1351 @@
+6.3s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+6.3s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+6.3s 3 0.00s - to python to disable frozen modules.
+6.3s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+6.9s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+6.9s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+6.9s 7 0.00s - to python to disable frozen modules.
+6.9s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+20.6s 9 Tous les paquets requis sont deja disponibles (torch/torchvision Kaggle non touches).
+23.2s 10 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 862.0/862.0 kB 5.5 MB/s eta 0:00:00
+23.4s 11 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 862.0/862.0 kB 5.5 MB/s eta 0:00:00
+25.8s 12 Device: cuda
+25.8s 13 {
+25.8s 14 "session_budget_hours": 10.0,
+25.8s 15 "denoise_batch_size": 64,
+25.8s 16 "cache_images_in_ram": true,
+25.8s 17 "denoise_max_epochs": 100,
+25.8s 18 "denoise_patience": 8,
+25.8s 19 "denoise_lr": 0.0002,
+25.8s 20 "denoise_lambda_perc": 0.1,
+25.8s 21 "denoise_lambda_low_rank": 0.05,
+25.8s 22 "nuclear_loss_every_n_steps": 4,
+25.8s 23 "recog_skip": [
+25.8s 24 "v3_mse_denoised"
+25.8s 25 ],
+25.8s 26 "recog_run": [
+25.8s 27 "clean",
+25.8s 28 "noisy",
+25.8s 29 "identity64_denoised",
+25.8s 30 "v3_id_denoised",
+25.8s 31 "v3_ctrl_denoised",
+25.8s 32 "dncnn_denoised",
+25.8s 33 "dncnn_id_denoised",
+25.8s 34 "dncnn_idctrl_denoised",
+25.8s 35 "restormer_denoised",
+25.8s 36 "restormer_id_denoised",
+25.8s 37 "restormer_idctrl_denoised",
+25.8s 38 "nafnet_denoised",
+25.8s 39 "proposed_denoised"
+25.8s 40 ],
+25.8s 41 "recog_retry": {
+25.8s 42 "restormer_denoised": 1,
+25.8s 43 "nafnet_denoised": 1
+25.8s 44 },
+25.8s 45 "frozen_eval": true,
+25.8s 46 "frozen_eval_only": true,
+25.8s 47 "frozen_batch": 128,
+25.8s 48 "frozen_recognizers": [
+25.8s 49 [
+25.8s 50 "vggface2",
+25.8s 51 "full"
+25.8s 52 ],
+25.8s 53 [
+25.8s 54 "casia",
+25.8s 55 "core"
+25.8s 56 ]
+25.8s 57 ],
+25.8s 58 "frozen_lowres": true,
+25.8s 59 "frozen_noise_seeds": [
+25.8s 60 2026,
+25.8s 61 2027,
+25.8s 62 2028
+25.8s 63 ],
+25.8s 64 "frozen_equiv_margin": 0.002,
+25.8s 65 "frozen_cluster_boot": 1000,
+25.8s 66 "frozen_core_tags": [
+25.8s 67 "noisy",
+25.8s 68 "identity64_denoised",
+25.8s 69 "dncnn_denoised",
+25.8s 70 "dncnn_id_denoised",
+25.8s 71 "dncnn_idctrl_denoised",
+25.8s 72 "restormer_id_denoised",
+25.8s 73 "restormer_idctrl_denoised",
+25.8s 74 "v3_id_denoised",
+25.8s 75 "v3_ctrl_denoised",
+25.8s 76 "nafnet_denoised",
+25.8s 77 "proposed_denoised",
+25.8s 78 "lr_noisy",
+25.8s 79 "lr_dncnn",
+25.8s 80 "lr_dncnn_id",
+25.8s 81 "lr_dncnn_idctrl",
+25.8s 82 "lr_restormer_id",
+25.8s 83 "lr_restormer_idctrl",
+25.8s 84 "lr_v3_id",
+25.8s 85 "lr_v3_ctrl",
+25.8s 86 "lr_nafnet",
+25.8s 87 "lr_proposed",
+25.8s 88 "identity64aa",
+25.8s 89 "med3_224",
+25.8s 90 "lr_median3",
+25.8s 91 "lr_bm3d",
+25.8s 92 "aa_dncnn",
+25.8s 93 "aa_dncnn_id",
+25.8s 94 "aa_dncnn_idctrl",
+25.8s 95 "aa_restormer_id",
+25.8s 96 "aa_restormer_idctrl",
+25.8s 97 "aa_v3_id",
+25.8s 98 "aa_v3_ctrl",
+25.8s 99 "aa_nafnet",
+25.8s 100 "aa_proposed",
+25.8s 101 "lr_med3_g07",
+25.8s 102 "lr_med3_g10",
+25.8s 103 "lr_med5",
+25.8s 104 "lr_med5_g07",
+25.8s 105 "lr_med3_nlm6",
+25.8s 106 "lr_med3_nlm12",
+25.8s 107 "med3_g07_224",
+25.8s 108 "med5_224"
+25.8s 109 ],
+25.8s 110 "frozen_core_lowres_tags": [
+25.8s 111 "lr_noisy",
+25.8s 112 "lr_dncnn",
+25.8s 113 "lr_dncnn_id",
+25.8s 114 "lr_dncnn_idctrl",
+25.8s 115 "lr_restormer_id",
+25.8s 116 "lr_restormer_idctrl",
+25.8s 117 "lr_v3_id",
+25.8s 118 "lr_v3_ctrl",
+25.8s 119 "lr_median3",
+25.8s 120 "identity64aa",
+25.8s 121 "med3_224"
+25.8s 122 ],
+25.8s 123 "frozen_lowres_sweep_tags": [
+25.8s 124 "lr_noisy",
+25.8s 125 "lr_dncnn",
+25.8s 126 "lr_dncnn_id",
+25.8s 127 "lr_dncnn_idctrl",
+25.8s 128 "lr_restormer_id",
+25.8s 129 "lr_restormer_idctrl",
+25.8s 130 "lr_v3_id",
+25.8s 131 "lr_v3_ctrl",
+25.8s 132 "lr_median3"
+25.8s 133 ],
+25.8s 134 "frozen_aa_tags": [
+25.8s 135 "dncnn",
+25.8s 136 "dncnn_id",
+25.8s 137 "dncnn_idctrl",
+25.8s 138 "restormer_id",
+25.8s 139 "restormer_idctrl",
+25.8s 140 "v3_id",
+25.8s 141 "v3_ctrl",
+25.8s 142 "nafnet",
+25.8s 143 "proposed"
+25.8s 144 ],
+25.8s 145 "frozen_bm3d_pairs": 800,
+25.8s 146 "frozen_bm3d_seed": 11,
+25.8s 147 "frozen_bm3d_only_if_cached": true,
+25.8s 148 "frozen_severities": [
+25.8s 149 0.5,
+25.8s 150 1.0,
+25.8s 151 1.5,
+25.8s 152 2.0
+25.8s 153 ],
+25.8s 154 "frozen_sweep_tags": [
+25.8s 155 "noisy",
+25.8s 156 "identity64_denoised",
+25.8s 157 "dncnn_denoised",
+25.8s 158 "dncnn_id_denoised",
+25.8s 159 "dncnn_idctrl_denoised",
+25.8s 160 "restormer_idctrl_denoised",
+25.8s 161 "restormer_id_denoised",
+25.8s 162 "v3_ctrl_denoised",
+25.8s 163 "v3_id_denoised"
+25.8s 164 ],
+25.8s 165 "recog_version": "recog2",
+25.8s 166 "recog_reeval_legacy": true,
+25.8s 167 "recog_diag_denoisers": true,
+25.8s 168 "train_id_ft": true,
+25.8s 169 "id_ft_runs": [
+25.8s 170 {
+25.8s 171 "tag": "dncnn_id",
+25.8s 172 "base": "dncnn",
+25.8s 173 "lambda_id": 0.01,
+25.8s 174 "epochs": 6,
+25.8s 175 "lr": 0.0001
+25.8s 176 },
+25.8s 177 {
+25.8s 178 "tag": "dncnn_idctrl",
+25.8s 179 "base": "dncnn",
+25.8s 180 "lambda_id": 0.0,
+25.8s 181 "epochs": 6,
+25.8s 182 "lr": 0.0001
+25.8s 183 },
+25.8s 184 {
+25.8s 185 "tag": "restormer_id",
+25.8s 186 "base": "restormer",
+25.8s 187 "lambda_id": 0.01,
+25.8s 188 "epochs": 4,
+25.8s 189 "lr": 0.0001
+25.8s 190 },
+25.8s 191 {
+25.8s 192 "tag": "restormer_idctrl",
+25.8s 193 "base": "restormer",
+25.8s 194 "lambda_id": 0.0,
+25.8s 195 "epochs": 4,
+25.8s 196 "lr": 0.0001
+25.8s 197 }
+25.8s 198 ],
+25.8s 199 "use_amp": true,
+25.8s 200 "train_v3": true,
+25.8s 201 "v3_channels": 64,
+25.8s 202 "v3_branch": 32,
+25.8s 203 "v3_blocks": 6,
+25.8s 204 "v3_lr": 0.0005,
+25.8s 205 "v3_max_epochs": 40,
+25.8s 206 "v3_patience": 8,
+25.8s 207 "v3_id_batch": 16,
+25.8s 208 "v3_runs": [
+25.8s 209 {
+25.8s 210 "tag": "v3_mse",
+25.8s 211 "conditioned": false,
+25.8s 212 "lambda_id": 0.0,
+25.8s 213 "lambda_adv": 0.0,
+25.8s 214 "lambda_low_rank": 0.0,
+25.8s 215 "max_epochs": 20
+25.8s 216 },
+25.8s 217 {
+25.8s 218 "tag": "v3_id",
+25.8s 219 "conditioned": false,
+25.8s 220 "lambda_id": 0.01,
+25.8s 221 "lambda_adv": 0.0,
+25.8s 222 "lambda_low_rank": 0.0,
+25.8s 223 "init_from": "v3_mse",
+25.8s 224 "max_epochs": 6,
+25.8s 225 "lr": 0.0001
+25.8s 226 },
+25.8s 227 {
+25.8s 228 "tag": "v3_ctrl",
+25.8s 229 "conditioned": false,
+25.8s 230 "lambda_id": 0.0,
+25.8s 231 "lambda_adv": 0.0,
+25.8s 232 "lambda_low_rank": 0.0,
+25.8s 233 "init_from": "v3_mse",
+25.8s 234 "max_epochs": 6,
+25.8s 235 "lr": 0.0001
+25.8s 236 }
+25.8s 237 ],
+25.8s 238 "train_proposed_v2_denoiser": false,
+25.8s 239 "proposed_v2_max_epochs": 12,
+25.8s 240 "proposed_v2_severity_range": [
+25.8s 241 0.4,
+25.8s 242 1.6
+25.8s 243 ],
+25.8s 244 "proposed_v2_lambda_noise_aux": 0.1,
+25.8s 245 "run_denoiser_finetune": true,
+25.8s 246 "finetune_epochs": 5,
+25.8s 247 "finetune_lr": 5e-05,
+25.8s 248 "train_baseline_denoiser": true,
+25.8s 249 "baseline_max_epochs": 100,
+25.8s 250 "baseline_patience": 8,
+25.8s 251 "baseline_lr": 0.0002,
+25.8s 252 "baseline_lambda_l1": 100,
+25.8s 253 "train_dncnn_denoiser": true,
+25.8s 254 "dncnn_num_layers": 17,
+25.8s 255 "dncnn_max_epochs": 60,
+25.8s 256 "dncnn_patience": 8,
+25.8s 257 "dncnn_lr": 0.001,
+25.8s 258 "run_bm3d_baseline": true,
+25.8s 259 "bm3d_sigma_psd": 0.12,
+25.8s 260 "train_nafnet_denoiser": true,
+25.8s 261 "nafnet_width": 32,
+25.8s 262 "nafnet_max_epochs": 40,
+25.8s 263 "nafnet_patience": 8,
+25.8s 264 "nafnet_lr": 0.0002,
+25.8s 265 "train_restormer_denoiser": true,
+25.8s 266 "restormer_width": 32,
+25.8s 267 "restormer_max_epochs": 12,
+25.8s 268 "restormer_patience": 8,
+25.8s 269 "restormer_lr": 0.0002,
+25.8s 270 "recog_batch_size": 32,
+25.8s 271 "recog_max_epochs": 8,
+25.8s 272 "recog_patience": 2,
+25.8s 273 "recog_lr": 0.0002,
+25.8s 274 "embedding_size": 512,
+25.8s 275 "arcface_s": 64.0,
+25.8s 276 "arcface_m": 0.5,
+25.8s 277 "num_val_pairs": 20000,
+25.8s 278 "eval_seed": 42,
+25.8s 279 "denoiser_native_res": 64,
+25.8s 280 "lfw_num_folds": 10
+25.8s 281 }
+25.8s 282 Budget de session : 10.0h (deadline a 13:52:23)
+25.8s 283 Contenu de /kaggle/input :
+25.8s 284 - datasets
+25.8s 285 CelebA dir     : /kaggle/input/datasets/jessicali9530/celeba-dataset/img_align_celeba/img_align_celeba
+25.8s 286 VGGFace2 train : /kaggle/input/datasets/hearfool/vggface2/train
+25.8s 287 VGGFace2 val   : /kaggle/input/datasets/hearfool/vggface2/val
+25.8s 288 LFW root       : /kaggle/input/datasets/jessicali9530/lfw-dataset
+26.4s 289 (checkpoint 'generator_proposed_best.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+26.4s 290 /kaggle/working/outputs/generator_proposed_best.pth
+26.6s 291 (checkpoint 'baseline_generator_best.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+26.6s 292 /kaggle/working/outputs/baseline_generator_best.pth
+27.1s 293 (checkpoint 'arcface_clean_best.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+27.1s 294 /kaggle/working/outputs/arcface_clean_best.pth
+27.3s 295 ======================================================================
+27.3s 296 VERIFICATION DES DONNEES
+27.3s 297 ======================================================================
+29.1s 298 [OK] CelebA — /kaggle/input/datasets/jessicali9530/celeba-dataset/img_align_celeba/img_align_celeba | ~202599 images | exemple 083648.jpg taille (178, 218)
+30.7s 299 [OK] VGGFace2 train — /kaggle/input/datasets/hearfool/vggface2/train | 480 identites | ex. 'n000002' contient 315 images
+30.7s 300 [OK] VGGFace2 val — /kaggle/input/datasets/hearfool/vggface2/val | 60 identites | ex. 'n000001' contient 424 images
+30.9s 301 Colonnes pairs.csv : ['name', 'imagenum1', 'imagenum2', 'Unnamed: 3']
+30.9s 302 Premieres lignes :
+30.9s 303 name  imagenum1 imagenum2  Unnamed: 3
+30.9s 304 0    Abel_Pacheco          1         4         NaN
+30.9s 305 1  Akhmed_Zakayev          1         3         NaN
+30.9s 306 2  Akhmed_Zakayev          2         3         NaN
+30.9s 307 Colonnes pairs.csv detectees : ['name', 'imagenum1', 'imagenum2', 'Unnamed: 3']
+30.9s 308 50 paires LFW chargees (50 genuines / 0 impostrices)
+34.1s 309 [OK] LFW — pairs.csv OK (50 paires lues sur l'echantillon) | images sous /kaggle/input/datasets/jessicali9530/lfw-dataset/lfw-deepfunneled/lfw-deepfunneled | 20/20 paires-test resolues avec succes
+34.1s 310 ======================================================================
+34.1s 311 TOUT EST OK -> vous pouvez lancer 'Save & Run All (Commit)' en confiance.
+34.1s 312 ======================================================================
+34.1s 313 tot
+34.1s 314 Acceleration : AMP=ON | cudnn.benchmark=True
+41.2s 315 (checkpoint 'celeba_cache64_uint8.pt' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+42.6s 316 Cache CelebA charge depuis le disque : /kaggle/working/outputs/celeba_cache64_uint8.pt (202599 images, quelques secondes).
+42.6s 317 CelebA -> train 162079 | val 20259 | test 20261
+43.3s 318 Cache CelebA place en memoire GPU (2.49 Go) -> chargement des batches sans CPU.
+44.6s 319 Downloading: "https://download.pytorch.org/models/vgg16-397923af.pth" to /root/.cache/torch/hub/checkpoints/vgg16-397923af.pth
+44.6s 320 0%|          | 0.00/528M [00:00<?, ?B/s]
+44.7s 321 0%|          | 0.00/528M [00:00<?, ?B/s]  4%|▍         | 22.0M/528M [00:00<00:02, 230MB/s]
+44.8s 322 4%|▍         | 22.0M/528M [00:00<00:02, 230MB/s]  9%|▉         | 46.8M/528M [00:00<00:02, 247MB/s]
+44.9s 323 9%|▉         | 46.8M/528M [00:00<00:02, 247MB/s] 14%|█▎        | 71.6M/528M [00:00<00:01, 253MB/s]
+45.0s 324 14%|█▎        | 71.6M/528M [00:00<00:01, 253MB/s] 18%|█▊        | 96.4M/528M [00:00<00:01, 256MB/s]
+45.1s 325 18%|█▊        | 96.4M/528M [00:00<00:01, 256MB/s] 23%|██▎       | 122M/528M [00:00<00:01, 258MB/s]
+45.2s 326 23%|██▎       | 122M/528M [00:00<00:01, 258MB/s]  28%|██▊       | 147M/528M [00:00<00:01, 260MB/s]
+45.3s 327 28%|██▊       | 147M/528M [00:00<00:01, 260MB/s] 33%|███▎      | 172M/528M [00:00<00:01, 253MB/s]
+45.4s 328 33%|███▎      | 172M/528M [00:00<00:01, 253MB/s] 37%|███▋      | 196M/528M [00:00<00:01, 249MB/s]
+45.5s 329 37%|███▋      | 196M/528M [00:00<00:01, 249MB/s] 42%|████▏     | 220M/528M [00:00<00:01, 246MB/s]
+45.6s 330 42%|████▏     | 220M/528M [00:00<00:01, 246MB/s] 46%|████▌     | 244M/528M [00:01<00:01, 248MB/s]
+45.7s 331 46%|████▌     | 244M/528M [00:01<00:01, 248MB/s] 51%|█████     | 268M/528M [00:01<00:01, 245MB/s]
+45.8s 332 51%|█████     | 268M/528M [00:01<00:01, 245MB/s] 55%|█████▌    | 291M/528M [00:01<00:01, 245MB/s]
+45.9s 333 55%|█████▌    | 291M/528M [00:01<00:01, 245MB/s] 60%|█████▉    | 315M/528M [00:01<00:00, 244MB/s]
+46.0s 334 60%|█████▉    | 315M/528M [00:01<00:00, 244MB/s] 64%|██████▍   | 339M/528M [00:01<00:00, 248MB/s]
+46.1s 335 64%|██████▍   | 339M/528M [00:01<00:00, 248MB/s] 69%|██████▉   | 364M/528M [00:01<00:00, 253MB/s]
+46.2s 336 69%|██████▉   | 364M/528M [00:01<00:00, 253MB/s] 74%|███████▎  | 389M/528M [00:01<00:00, 254MB/s]
+46.3s 337 74%|███████▎  | 389M/528M [00:01<00:00, 254MB/s] 78%|███████▊  | 413M/528M [00:01<00:00, 253MB/s]
+46.4s 338 78%|███████▊  | 413M/528M [00:01<00:00, 253MB/s] 83%|████████▎ | 438M/528M [00:01<00:00, 252MB/s]
+46.5s 339 83%|████████▎ | 438M/528M [00:01<00:00, 252MB/s] 87%|████████▋ | 462M/528M [00:01<00:00, 247MB/s]
+46.7s 340 87%|████████▋ | 462M/528M [00:01<00:00, 247MB/s] 92%|█████████▏| 485M/528M [00:02<00:00, 217MB/s]
+46.8s 341 92%|█████████▏| 485M/528M [00:02<00:00, 217MB/s] 96%|█████████▌| 507M/528M [00:02<00:00, 196MB/s]
+46.9s 342 96%|█████████▌| 507M/528M [00:02<00:00, 196MB/s]100%|█████████▉| 526M/528M [00:02<00:00, 187MB/s]
+46.9s 343 100%|█████████▉| 526M/528M [00:02<00:00, 187MB/s]100%|██████████| 528M/528M [00:02<00:00, 234MB/s]
+47.3s 344 100%|██████████| 528M/528M [00:02<00:00, 234MB/s]
+47.3s 345 
+47.3s 346 
+50.2s 347 [proposed] Entrainement deja termine (session precedente) -> chargement de /kaggle/working/outputs/generator_proposed_best.pth, entrainement saute.
+52.5s 348 [baseline] Entrainement deja termine (session precedente) -> chargement de /kaggle/working/outputs/baseline_generator_best.pth, entrainement saute.
+52.9s 349 (checkpoint 'dncnn_generator_best.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+52.9s 350 (checkpoint 'history_denoise_dncnn.json' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+52.9s 351 [dncnn] Entrainement deja termine (session precedente) -> chargement de /kaggle/working/outputs/dncnn_generator_best.pth, entrainement saute.
+53.4s 352 Downloading: "https://download.pytorch.org/models/resnet50-11ad3fa6.pth" to /root/.cache/torch/hub/checkpoints/resnet50-11ad3fa6.pth
+53.4s 353 0%|          | 0.00/97.8M [00:00<?, ?B/s]
+53.5s 354 0%|          | 0.00/97.8M [00:00<?, ?B/s] 20%|█▉        | 19.4M/97.8M [00:00<00:00, 202MB/s]
+53.6s 355 20%|█▉        | 19.4M/97.8M [00:00<00:00, 202MB/s] 40%|████      | 39.4M/97.8M [00:00<00:00, 206MB/s]
+53.7s 356 40%|████      | 39.4M/97.8M [00:00<00:00, 206MB/s] 60%|██████    | 59.1M/97.8M [00:00<00:00, 207MB/s]
+53.8s 357 60%|██████    | 59.1M/97.8M [00:00<00:00, 207MB/s] 82%|████████▏ | 80.1M/97.8M [00:00<00:00, 212MB/s]
+53.9s 358 82%|████████▏ | 80.1M/97.8M [00:00<00:00, 212MB/s]100%|██████████| 97.8M/97.8M [00:00<00:00, 212MB/s]
+53.9s 359 100%|██████████| 97.8M/97.8M [00:00<00:00, 212MB/s]
+53.9s 360 
+53.9s 361 
+54.5s 362 (checkpoint 'generator_v3_mse_best.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+54.5s 363 (checkpoint 'history_denoise_v3_mse.json' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+54.5s 364 [v3_mse] Entrainement deja termine (session precedente) -> chargement, entrainement saute.
+55.4s 365 (checkpoint 'generator_v3_id_best.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+55.4s 366 (checkpoint 'history_denoise_v3_id.json' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+55.4s 367 [v3_id] Entrainement deja termine (session precedente) -> chargement, entrainement saute.
+56.3s 368 (checkpoint 'generator_v3_ctrl_best.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+56.3s 369 (checkpoint 'history_denoise_v3_ctrl.json' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+56.3s 370 [v3_ctrl] Entrainement deja termine (session precedente) -> chargement, entrainement saute.
+57.0s 371 (checkpoint 'nafnet_generator_best.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+57.0s 372 (checkpoint 'history_denoise_nafnet.json' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+57.0s 373 [nafnet] Entrainement deja termine (session precedente) -> chargement de /kaggle/working/outputs/nafnet_generator_best.pth, entrainement saute.
+57.9s 374 (checkpoint 'restormer_generator_best.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+57.9s 375 (checkpoint 'history_denoise_restormer.json' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+57.9s 376 [restormer] Entrainement deja termine (session precedente) -> chargement de /kaggle/working/outputs/restormer_generator_best.pth, entrainement saute.
+58.8s 377 (checkpoint 'generator_dncnn_id_best.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+58.8s 378 (checkpoint 'history_denoise_dncnn_id.json' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+58.8s 379 [dncnn_id] Fine-tuning deja termine (session precedente) -> chargement.
+59.5s 380 (checkpoint 'generator_dncnn_idctrl_best.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+59.5s 381 (checkpoint 'history_denoise_dncnn_idctrl.json' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+59.5s 382 [dncnn_idctrl] Fine-tuning deja termine (session precedente) -> chargement.
+60.6s 383 (checkpoint 'generator_restormer_id_best.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+60.6s 384 (checkpoint 'history_denoise_restormer_id.json' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+60.6s 385 [restormer_id] Fine-tuning deja termine (session precedente) -> chargement.
+61.8s 386 (checkpoint 'generator_restormer_idctrl_best.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+61.8s 387 (checkpoint 'history_denoise_restormer_idctrl.json' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+61.8s 388 [restormer_idctrl] Fine-tuning deja termine (session precedente) -> chargement.
+62.1s 389 Debruiteur BM3D pret (pas d'entrainement -> applique directement en CELL 11).
+62.1s 390 (checkpoint 'bm3d_restoration_metrics.json' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+62.1s 391 [bm3d] Metriques de restauration deja calculees : {"n_images": 256, "psnr": 24.595089751276273, "ssim": 0.8111003041267395, "sigma_psd": 0.12}
+62.1s 392 Pas de debruiteur proposed_v2 disponible -> la config 'proposed_v2_denoised' sera sautee en CELL 11.
+62.2s 393 frozen_eval_only=True -> tableau de restauration saute (deja produit dans la session precedente).
+63.1s 394 (checkpoint 'generator_proposed_finetuned_vggface2.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+63.1s 395 [finetune_vggface2] Deja termine (session precedente) -> chargement de /kaggle/working/outputs/generator_proposed_finetuned_vggface2.pth, fine-tuning saute.
+63.1s 396 Fine-tuning proposed_v2 saute (desactive ou VGGFace2/debruiteur proposed_v2 indisponible).
+65.4s 397 (checkpoint 'baseline_generator_finetuned_vggface2.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+65.4s 398 [finetune_vggface2_baseline] Deja termine (session precedente) -> chargement de /kaggle/working/outputs/baseline_generator_finetuned_vggface2.pth, fine-tuning saute.
+65.9s 399 (checkpoint 'dncnn_generator_finetuned_vggface2.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+65.9s 400 [finetune_vggface2_dncnn] Deja termine (session precedente) -> chargement de /kaggle/working/outputs/dncnn_generator_finetuned_vggface2.pth, fine-tuning saute.
+66.6s 401 (checkpoint 'nafnet_generator_finetuned_vggface2.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+66.6s 402 [finetune_vggface2_nafnet] Deja termine (session precedente) -> chargement de /kaggle/working/outputs/nafnet_generator_finetuned_vggface2.pth, fine-tuning saute.
+67.3s 403 (checkpoint 'restormer_generator_finetuned_vggface2.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+67.3s 404 [finetune_vggface2_restormer] Deja termine (session precedente) -> chargement de /kaggle/working/outputs/restormer_generator_finetuned_vggface2.pth, fine-tuning saute.
+67.8s 405 (checkpoint 'v3_mse_generator_finetuned_vggface2.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+67.8s 406 [finetune_vggface2_v3_mse] Deja termine (session precedente) -> chargement de /kaggle/working/outputs/v3_mse_generator_finetuned_vggface2.pth, fine-tuning saute.
+68.1s 407 (checkpoint 'v3_id_generator_finetuned_vggface2.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+68.1s 408 [finetune_vggface2_v3_id] Deja termine (session precedente) -> chargement de /kaggle/working/outputs/v3_id_generator_finetuned_vggface2.pth, fine-tuning saute.
+68.3s 409 (checkpoint 'v3_ctrl_generator_finetuned_vggface2.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+68.3s 410 [finetune_vggface2_v3_ctrl] Deja termine (session precedente) -> chargement de /kaggle/working/outputs/v3_ctrl_generator_finetuned_vggface2.pth, fine-tuning saute.
+84.0s 411 VGGFace2 -> train 176398 images / 480 identites | val 21295 images / 60 identites
+84.2s 412 Ordre des configurations de reconnaissance : ['clean', 'noisy', 'identity64_denoised', 'v3_id_denoised', 'v3_ctrl_denoised', 'dncnn_denoised', 'dncnn_id_denoised', 'dncnn_idctrl_denoised', 'restormer_denoised', 'restormer_id_denoised', 'restormer_idctrl_denoised', 'nafnet_denoised', 'proposed_denoised']
+84.2s 413 frozen_eval_only=True -> entrainement/evaluation de reconnaissance sautes (deja termines).
+84.2s 414 
+84.2s 415 Recapitulatif (accuracy / AUC, derniere meilleure valeur) :
+84.2s 416 LFW_ROOT ou recognition_results indisponible : CELL 12 sautee. Attachez un dataset Kaggle contenant pairs.csv et relancez a partir de CELL 1.
+88.5s 417 [qualitative] Pool de 40 candidats | gain PSNR (propose vs bruit) : min=+1.69dB, mediane=+9.11dB, max=+13.75dB -> ces 3 cas sont retenus tels quels.
+91.0s 418 [qualitative] Grille d'exemples sauvegardee : /kaggle/working/outputs/qualitative_denoising_examples.png (3 cas [pire/median/meilleur gain PSNR] x 6 configurations : clean, noisy, dncnn_denoised, nafnet_denoised, restormer_denoised, proposed_denoised)
+91.2s 419 Colonnes pairs.csv detectees : ['name', 'imagenum1', 'imagenum2', 'Unnamed: 3']
+91.6s 420 6000 paires LFW chargees (3000 genuines / 3000 impostrices)
+96.2s 421 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 9.4 MB/s eta 0:00:00
+96.4s 422 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 9.4 MB/s eta 0:00:00
+226.5s 423 [frozen:vggface2] poids telecharges (facenet-pytorch).
+226.5s 424 [frozen:vggface2] reconnaisseur fige : FaceNet InceptionResnetV1 (VGGFace2, pre-entraine) | independant : True | portee : full
+276.8s 425 [frozen] LFW : 6000 paires, 7701 images uniques, 0 paires ignorees, 3131 groupes (identite de la 1re image).
+276.8s 426 (checkpoint 'frozen_lfw_sims.npz' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+277.1s 427 [frozen:vggface2] reprise : 209 evaluations deja faites.
+292.9s 428 
+292.9s 429 [frozen:vggface2] Reconnaisseur : FaceNet InceptionResnetV1 (VGGFace2, pre-entraine)
+292.9s 430 [frozen:vggface2] Severite 1.0, graine 2026, 6000 paires LFW (IC95 % de DeLong) :
+292.9s 431 n_pairs     AUC  AUC_lo  AUC_hi  TAR@FAR1%  LFW_10fold_acc  LFW_10fold_std   idCos
+292.9s 432 condition
+292.9s 433 clean                         6000  0.9926  0.9907  0.9945     0.9277           96.42            0.74  1.0000
+292.9s 434 clean64                       6000  0.9891  0.9869  0.9914     0.8933           95.60            0.84  0.9604
+292.9s 435 noisy                         6000  0.9852  0.9824  0.9879     0.8550           94.72            0.97  0.9135
+292.9s 436 identity64_denoised           6000  0.9677  0.9635  0.9718     0.7090           91.37            1.39  0.7737
+292.9s 437 baseline_denoised             6000  0.9515  0.9463  0.9567     0.6087           89.00            1.07  0.7278
+292.9s 438 baseline_ft_denoised          6000  0.9708  0.9669  0.9747     0.7430           92.15            0.77  0.8264
+292.9s 439 dncnn_denoised                6000  0.9802  0.9771  0.9833     0.8137           93.75            1.14  0.8744
+292.9s 440 dncnn_ft_denoised             6000  0.9810  0.9780  0.9840     0.8137           93.93            1.08  0.8746
+292.9s 441 dncnn_id_denoised             6000  0.9811  0.9781  0.9842     0.8133           93.75            1.19  0.8739
+292.9s 442 dncnn_idctrl_denoised         6000  0.9807  0.9776  0.9838     0.8150           93.58            1.20  0.8739
+292.9s 443 nafnet_denoised               6000  0.9787  0.9754  0.9819     0.7963           93.13            0.57  0.8521
+292.9s 444 nafnet_ft_denoised            6000  0.9788  0.9756  0.9820     0.7973           93.15            0.67  0.8526
+292.9s 445 proposed_denoised             6000  0.9771  0.9737  0.9804     0.7660           93.07            0.82  0.8569
+292.9s 446 proposed_ft_denoised          6000  0.9770  0.9736  0.9804     0.7753           92.93            0.81  0.8650
+292.9s 447 restormer_denoised            6000  0.9780  0.9747  0.9814     0.7683           93.05            0.84  0.8467
+292.9s 448 restormer_ft_denoised         6000  0.9780  0.9747  0.9813     0.7850           93.22            0.79  0.8484
+292.9s 449 restormer_id_denoised         6000  0.9781  0.9748  0.9814     0.7693           93.17            0.78  0.8463
+292.9s 450 restormer_idctrl_denoised     6000  0.9777  0.9743  0.9810     0.7837           93.02            0.68  0.8421
+292.9s 451 v3_ctrl_denoised              6000  0.9751  0.9715  0.9787     0.7577           92.35            0.80  0.8293
+292.9s 452 v3_ctrl_ft_denoised           6000  0.9750  0.9714  0.9786     0.7530           92.47            0.91  0.8288
+292.9s 453 v3_id_denoised                6000  0.9757  0.9721  0.9792     0.7597           92.98            0.82  0.8328
+292.9s 454 v3_id_ft_denoised             6000  0.9757  0.9722  0.9792     0.7643           92.63            0.77  0.8342
+292.9s 455 v3_mse_denoised               6000  0.9754  0.9719  0.9790     0.7603           92.37            0.84  0.8344
+292.9s 456 v3_mse_ft_denoised            6000  0.9754  0.9719  0.9790     0.7547           92.88            0.76  0.8320
+292.9s 457 lr_clean                      6000  0.9847  0.9820  0.9875     0.8717           94.53            0.63  0.9312
+292.9s 458 lr_noisy                      6000  0.8517  0.8421  0.8613     0.1233           77.37            2.29  0.4778
+292.9s 459 lr_baseline                   6000  0.9430  0.9373  0.9486     0.5417           87.75            1.38  0.6840
+292.9s 460 lr_baseline_ft                6000  0.9647  0.9603  0.9690     0.6823           91.03            1.50  0.7927
+292.9s 461 lr_dncnn                      6000  0.9724  0.9686  0.9762     0.7597           91.88            1.45  0.8499
+292.9s 462 lr_dncnn_ft                   6000  0.9738  0.9702  0.9775     0.7720           92.45            1.40  0.8586
+292.9s 463 lr_dncnn_id                   6000  0.9748  0.9712  0.9784     0.7743           92.83            1.16  0.8610
+292.9s 464 lr_dncnn_idctrl               6000  0.9734  0.9697  0.9771     0.7620           92.40            1.25  0.8551
+292.9s 465 lr_nafnet                     6000  0.9727  0.9690  0.9765     0.7650           92.13            1.25  0.8451
+292.9s 466 lr_nafnet_ft                  6000  0.9735  0.9698  0.9772     0.7803           92.18            1.16  0.8543
+292.9s 467 lr_proposed                   6000  0.9705  0.9666  0.9744     0.7377           92.08            1.11  0.8362
+292.9s 468 lr_proposed_ft                6000  0.9709  0.9670  0.9748     0.7643           92.23            1.25  0.8423
+292.9s 469 lr_restormer                  6000  0.9735  0.9698  0.9772     0.7663           92.33            1.36  0.8501
+292.9s 470 lr_restormer_ft               6000  0.9737  0.9700  0.9774     0.7650           92.60            1.21  0.8576
+292.9s 471 lr_restormer_id               6000  0.9748  0.9712  0.9784     0.7910           92.62            1.20  0.8542
+292.9s 472 lr_restormer_idctrl           6000  0.9738  0.9702  0.9775     0.7673           92.77            1.18  0.8506
+292.9s 473 lr_v3_ctrl                    6000  0.9731  0.9693  0.9768     0.7477           92.55            1.31  0.8521
+292.9s 474 lr_v3_ctrl_ft                 6000  0.9733  0.9696  0.9770     0.7583           92.42            1.38  0.8536
+292.9s 475 lr_v3_id                      6000  0.9747  0.9711  0.9783     0.7807           92.98            1.14  0.8571
+292.9s 476 lr_v3_id_ft                   6000  0.9734  0.9697  0.9771     0.7593           92.55            1.20  0.8540
+292.9s 477 lr_v3_mse                     6000  0.9724  0.9687  0.9762     0.7540           92.33            1.14  0.8485
+292.9s 478 lr_v3_mse_ft                  6000  0.9737  0.9701  0.9774     0.7627           92.32            1.23  0.8553
+292.9s 479 identity64aa                  6000  0.9805  0.9773  0.9837     0.8333           94.00            0.85  0.8885
+292.9s 480 med3_224                      6000  0.9910  0.9889  0.9930     0.9077           96.05            0.82  0.9768
+292.9s 481 lr_median3                    6000  0.9328  0.9266  0.9390     0.5417           86.08            1.59  0.6463
+292.9s 482 aa_dncnn                      6000  0.9698  0.9658  0.9738     0.7357           92.18            0.83  0.8458
+292.9s 483 aa_dncnn_id                   6000  0.9724  0.9686  0.9763     0.7647           92.35            0.78  0.8603
+292.9s 484 aa_dncnn_idctrl               6000  0.9705  0.9666  0.9745     0.7477           92.23            0.90  0.8512
+292.9s 485 aa_restormer_id               6000  0.9752  0.9716  0.9788     0.7743           92.75            0.87  0.8603
+292.9s 486 aa_restormer_idctrl           6000  0.9722  0.9684  0.9760     0.7597           92.37            0.83  0.8466
+292.9s 487 aa_v3_id                      6000  0.9717  0.9679  0.9756     0.7670           92.32            0.69  0.8565
+292.9s 488 aa_v3_ctrl                    6000  0.9679  0.9638  0.9721     0.7543           91.50            0.89  0.8415
+292.9s 489 aa_nafnet                     6000  0.9698  0.9659  0.9738     0.7197           91.92            1.02  0.8366
+292.9s 490 aa_proposed                   6000  0.9764  0.9730  0.9798     0.7897           92.72            1.08  0.8667
+292.9s 491 lr_med3_g07                   6000  0.9009  0.8933  0.9086     0.3863           82.33            1.86  0.5559
+292.9s 492 lr_med3_g10                   6000  0.8450  0.8353  0.8547     0.2370           75.93            1.64  0.4381
+292.9s 493 lr_med5                       6000  0.7899  0.7787  0.8011     0.1640           71.52            2.15  0.3216
+292.9s 494 lr_med5_g07                   6000  0.7504  0.7382  0.7625     0.1203           68.28            1.34  0.2671
+292.9s 495 lr_med3_nlm6                  6000  0.8608  0.8516  0.8700     0.2540           78.60            2.56  0.4903
+292.9s 496 lr_med3_nlm12                 6000  0.7329  0.7204  0.7454     0.0887           66.43            2.68  0.2499
+292.9s 497 med3_g07_224                  6000  0.9905  0.9884  0.9926     0.9040           96.02            0.99  0.9730
+292.9s 498 med5_224                      6000  0.9890  0.9867  0.9913     0.8810           95.53            0.92  0.9605
+292.9s 499 lr_bm3d                        800  0.9296  0.9126  0.9466     0.4450             NaN             NaN  0.6209
+702.4s 500 
+702.4s 501 [frozen:vggface2] Comparaisons appariees (dAUC = A - B ; IC DeLong ; IC bootstrap par identite ; Holm par famille ; robust = Holm<0.05 ET IC par identite excluant 0) :
+702.4s 502 family                         A                         B  severity  n_pairs  dAUC(A-B)   ci_lo   ci_hi     p_delong  cluster_ci_lo  cluster_ci_hi       p_holm  signif_holm05  cluster_excludes_0  robust  equiv_pm0.002
+702.4s 503 den_vs_noisy         baseline_denoised                     noisy       1.0     6000    -0.0337 -0.0381 -0.0294 0.000000e+00        -0.0385        -0.0288 0.000000e+00           True                True    True          False
+702.4s 504 den_vs_identity64         baseline_denoised       identity64_denoised       1.0     6000    -0.0162 -0.0203 -0.0121 1.090000e-14        -0.0208        -0.0115 1.090000e-13           True                True    True          False
+702.4s 505 lowres_den_vs_noisy               lr_baseline                  lr_noisy       1.0     6000     0.0912  0.0817  0.1008 0.000000e+00         0.0808         0.1008 0.000000e+00           True                True    True          False
+702.4s 506 den_vs_noisy      baseline_ft_denoised                     noisy       1.0     6000    -0.0144 -0.0172 -0.0115 0.000000e+00        -0.0177        -0.0113 0.000000e+00           True                True    True          False
+702.4s 507 den_vs_identity64      baseline_ft_denoised       identity64_denoised       1.0     6000     0.0031  0.0000  0.0062 4.820000e-02        -0.0003         0.0068 4.820000e-02           True               False   False          False
+702.4s 508 lowres_den_vs_noisy            lr_baseline_ft                  lr_noisy       1.0     6000     0.1129  0.1035  0.1224 0.000000e+00         0.1027         0.1226 0.000000e+00           True                True    True          False
+702.4s 509 den_vs_noisy            dncnn_denoised                     noisy       1.0     6000    -0.0050 -0.0072 -0.0028 8.160000e-06        -0.0075        -0.0025 3.260000e-05           True                True    True          False
+702.4s 510 den_vs_identity64            dncnn_denoised       identity64_denoised       1.0     6000     0.0125  0.0096  0.0154 0.000000e+00         0.0096         0.0160 0.000000e+00           True                True    True          False
+702.4s 511 lowres_den_vs_noisy                  lr_dncnn                  lr_noisy       1.0     6000     0.1207  0.1111  0.1302 0.000000e+00         0.1100         0.1310 0.000000e+00           True                True    True          False
+702.4s 512 den_vs_noisy         dncnn_ft_denoised                     noisy       1.0     6000    -0.0042 -0.0063 -0.0020 1.100000e-04        -0.0066        -0.0017 2.210000e-04           True                True    True          False
+702.4s 513 den_vs_identity64         dncnn_ft_denoised       identity64_denoised       1.0     6000     0.0133  0.0105  0.0162 0.000000e+00         0.0106         0.0167 0.000000e+00           True                True    True          False
+702.4s 514 lowres_den_vs_noisy               lr_dncnn_ft                  lr_noisy       1.0     6000     0.1221  0.1126  0.1316 0.000000e+00         0.1116         0.1324 0.000000e+00           True                True    True          False
+702.4s 515 den_vs_noisy         dncnn_id_denoised                     noisy       1.0     6000    -0.0040 -0.0061 -0.0020 1.190000e-04        -0.0065        -0.0017 2.210000e-04           True                True    True          False
+702.4s 516 den_vs_identity64         dncnn_id_denoised       identity64_denoised       1.0     6000     0.0135  0.0107  0.0163 0.000000e+00         0.0106         0.0168 0.000000e+00           True                True    True          False
+702.4s 517 lowres_den_vs_noisy               lr_dncnn_id                  lr_noisy       1.0     6000     0.1231  0.1136  0.1326 0.000000e+00         0.1124         0.1335 0.000000e+00           True                True    True          False
+702.4s 518 den_vs_noisy     dncnn_idctrl_denoised                     noisy       1.0     6000    -0.0045 -0.0066 -0.0024 3.520000e-05        -0.0069        -0.0020 1.060000e-04           True                True    True          False
+702.4s 519 den_vs_identity64     dncnn_idctrl_denoised       identity64_denoised       1.0     6000     0.0130  0.0102  0.0158 0.000000e+00         0.0101         0.0164 0.000000e+00           True                True    True          False
+702.4s 520 lowres_den_vs_noisy           lr_dncnn_idctrl                  lr_noisy       1.0     6000     0.1217  0.1122  0.1312 0.000000e+00         0.1110         0.1319 0.000000e+00           True                True    True          False
+702.4s 521 den_vs_noisy           nafnet_denoised                     noisy       1.0     6000    -0.0065 -0.0086 -0.0044 2.900000e-09        -0.0089        -0.0041 1.740000e-08           True                True    True          False
+702.4s 522 den_vs_identity64           nafnet_denoised       identity64_denoised       1.0     6000     0.0110  0.0083  0.0137 6.660000e-16         0.0084         0.0141 9.330000e-15           True                True    True          False
+702.4s 523 lowres_den_vs_noisy                 lr_nafnet                  lr_noisy       1.0     6000     0.1210  0.1115  0.1305 0.000000e+00         0.1103         0.1308 0.000000e+00           True                True    True          False
+702.4s 524 den_vs_noisy        nafnet_ft_denoised                     noisy       1.0     6000    -0.0064 -0.0085 -0.0042 4.620000e-09        -0.0087        -0.0041 2.310000e-08           True                True    True          False
+702.4s 525 den_vs_identity64        nafnet_ft_denoised       identity64_denoised       1.0     6000     0.0111  0.0085  0.0137 0.000000e+00         0.0086         0.0142 0.000000e+00           True                True    True          False
+702.4s 526 lowres_den_vs_noisy              lr_nafnet_ft                  lr_noisy       1.0     6000     0.1218  0.1123  0.1313 0.000000e+00         0.1111         0.1317 0.000000e+00           True                True    True          False
+702.4s 527 den_vs_noisy         proposed_denoised                     noisy       1.0     6000    -0.0081 -0.0105 -0.0057 2.140000e-11        -0.0108        -0.0054 2.350000e-10           True                True    True          False
+702.4s 528 den_vs_identity64         proposed_denoised       identity64_denoised       1.0     6000     0.0094  0.0065  0.0123 3.250000e-10         0.0063         0.0127 1.770000e-09           True                True    True          False
+702.4s 529 lowres_den_vs_noisy               lr_proposed                  lr_noisy       1.0     6000     0.1188  0.1093  0.1283 0.000000e+00         0.1085         0.1287 0.000000e+00           True                True    True          False
+702.4s 530 den_vs_noisy      proposed_ft_denoised                     noisy       1.0     6000    -0.0082 -0.0105 -0.0059 3.440000e-12        -0.0111        -0.0055 4.130000e-11           True                True    True          False
+702.4s 531 den_vs_identity64      proposed_ft_denoised       identity64_denoised       1.0     6000     0.0093  0.0064  0.0122 2.950000e-10         0.0062         0.0127 1.770000e-09           True                True    True          False
+702.4s 532 lowres_den_vs_noisy            lr_proposed_ft                  lr_noisy       1.0     6000     0.1192  0.1097  0.1287 0.000000e+00         0.1086         0.1294 0.000000e+00           True                True    True          False
+702.4s 533 den_vs_noisy        restormer_denoised                     noisy       1.0     6000    -0.0071 -0.0093 -0.0049 3.020000e-10        -0.0096        -0.0046 2.420000e-09           True                True    True          False
+702.4s 534 den_vs_identity64        restormer_denoised       identity64_denoised       1.0     6000     0.0104  0.0079  0.0129 6.660000e-16         0.0078         0.0133 9.330000e-15           True                True    True          False
+702.4s 535 lowres_den_vs_noisy              lr_restormer                  lr_noisy       1.0     6000     0.1218  0.1123  0.1313 0.000000e+00         0.1113         0.1317 0.000000e+00           True                True    True          False
+702.4s 536 den_vs_noisy     restormer_ft_denoised                     noisy       1.0     6000    -0.0072 -0.0094 -0.0050 1.830000e-10        -0.0096        -0.0047 1.650000e-09           True                True    True          False
+702.4s 537 den_vs_identity64     restormer_ft_denoised       identity64_denoised       1.0     6000     0.0103  0.0078  0.0128 6.660000e-16         0.0078         0.0133 9.330000e-15           True                True    True          False
+702.4s 538 lowres_den_vs_noisy           lr_restormer_ft                  lr_noisy       1.0     6000     0.1220  0.1124  0.1315 0.000000e+00         0.1114         0.1321 0.000000e+00           True                True    True          False
+702.4s 539 den_vs_noisy     restormer_id_denoised                     noisy       1.0     6000    -0.0071 -0.0093 -0.0048 4.610000e-10        -0.0097        -0.0045 3.230000e-09           True                True    True          False
+702.4s 540 den_vs_identity64     restormer_id_denoised       identity64_denoised       1.0     6000     0.0104  0.0079  0.0129 2.220000e-16         0.0079         0.0134 3.330000e-15           True                True    True          False
+702.4s 541 lowres_den_vs_noisy           lr_restormer_id                  lr_noisy       1.0     6000     0.1231  0.1136  0.1326 0.000000e+00         0.1123         0.1333 0.000000e+00           True                True    True          False
+702.4s 542 den_vs_noisy restormer_idctrl_denoised                     noisy       1.0     6000    -0.0075 -0.0098 -0.0052 6.990000e-11        -0.0101        -0.0049 6.990000e-10           True                True    True          False
+702.4s 543 den_vs_identity64 restormer_idctrl_denoised       identity64_denoised       1.0     6000     0.0100  0.0075  0.0124 1.330000e-15         0.0074         0.0129 1.470000e-14           True                True    True          False
+702.4s 544 lowres_den_vs_noisy       lr_restormer_idctrl                  lr_noisy       1.0     6000     0.1221  0.1126  0.1316 0.000000e+00         0.1116         0.1321 0.000000e+00           True                True    True          False
+702.4s 545 den_vs_noisy          v3_ctrl_denoised                     noisy       1.0     6000    -0.0101 -0.0126 -0.0076 2.220000e-15        -0.0129        -0.0075 3.770000e-14           True                True    True          False
+702.4s 546 den_vs_identity64          v3_ctrl_denoised       identity64_denoised       1.0     6000     0.0074  0.0050  0.0098 1.070000e-09         0.0051         0.0103 2.130000e-09           True                True    True          False
+702.4s 547 lowres_den_vs_noisy                lr_v3_ctrl                  lr_noisy       1.0     6000     0.1213  0.1118  0.1309 0.000000e+00         0.1107         0.1314 0.000000e+00           True                True    True          False
+702.4s 548 den_vs_noisy       v3_ctrl_ft_denoised                     noisy       1.0     6000    -0.0101 -0.0126 -0.0077 8.880000e-16        -0.0130        -0.0075 1.600000e-14           True                True    True          False
+702.4s 549 den_vs_identity64       v3_ctrl_ft_denoised       identity64_denoised       1.0     6000     0.0073  0.0050  0.0097 4.610000e-10         0.0051         0.0100 1.850000e-09           True                True    True          False
+702.4s 550 lowres_den_vs_noisy             lr_v3_ctrl_ft                  lr_noisy       1.0     6000     0.1216  0.1121  0.1311 0.000000e+00         0.1109         0.1316 0.000000e+00           True                True    True          False
+702.4s 551 den_vs_noisy            v3_id_denoised                     noisy       1.0     6000    -0.0095 -0.0119 -0.0071 6.000000e-15        -0.0122        -0.0070 8.660000e-14           True                True    True          False
+702.4s 552 den_vs_identity64            v3_id_denoised       identity64_denoised       1.0     6000     0.0080  0.0056  0.0104 1.250000e-10         0.0056         0.0109 8.760000e-10           True                True    True          False
+702.4s 553 lowres_den_vs_noisy                  lr_v3_id                  lr_noisy       1.0     6000     0.1230  0.1135  0.1324 0.000000e+00         0.1123         0.1333 0.000000e+00           True                True    True          False
+702.4s 554 den_vs_noisy         v3_id_ft_denoised                     noisy       1.0     6000    -0.0095 -0.0119 -0.0071 1.180000e-14        -0.0120        -0.0068 1.530000e-13           True                True    True          False
+702.4s 555 den_vs_identity64         v3_id_ft_denoised       identity64_denoised       1.0     6000     0.0080  0.0056  0.0104 5.950000e-11         0.0057         0.0109 5.350000e-10           True                True    True          False
+702.4s 556 lowres_den_vs_noisy               lr_v3_id_ft                  lr_noisy       1.0     6000     0.1217  0.1122  0.1312 0.000000e+00         0.1111         0.1318 0.000000e+00           True                True    True          False
+702.4s 557 den_vs_noisy           v3_mse_denoised                     noisy       1.0     6000    -0.0098 -0.0122 -0.0073 2.440000e-15        -0.0123        -0.0072 3.910000e-14           True                True    True          False
+702.4s 558 den_vs_identity64           v3_mse_denoised       identity64_denoised       1.0     6000     0.0077  0.0053  0.0102 5.730000e-10         0.0053         0.0107 1.850000e-09           True                True    True          False
+702.4s 559 lowres_den_vs_noisy                 lr_v3_mse                  lr_noisy       1.0     6000     0.1207  0.1112  0.1302 0.000000e+00         0.1101         0.1308 0.000000e+00           True                True    True          False
+702.4s 560 den_vs_noisy        v3_mse_ft_denoised                     noisy       1.0     6000    -0.0097 -0.0122 -0.0073 5.770000e-15        -0.0124        -0.0071 8.660000e-14           True                True    True          False
+702.4s 561 den_vs_identity64        v3_mse_ft_denoised       identity64_denoised       1.0     6000     0.0078  0.0054  0.0101 1.070000e-10         0.0054         0.0106 8.590000e-10           True                True    True          False
+702.4s 562 lowres_den_vs_noisy              lr_v3_mse_ft                  lr_noisy       1.0     6000     0.1220  0.1125  0.1315 0.000000e+00         0.1114         0.1321 0.000000e+00           True                True    True          False
+702.4s 563 controls       identity64_denoised                     noisy       1.0     6000    -0.0175 -0.0206 -0.0144 0.000000e+00        -0.0209        -0.0144 0.000000e+00           True                True    True          False
+702.4s 564 controls                   clean64                     clean       1.0     6000    -0.0035 -0.0044 -0.0025 1.360000e-12        -0.0048        -0.0025 1.360000e-12           True                True    True          False
+702.4s 565 controls       identity64_denoised                   clean64       1.0     6000    -0.0214 -0.0248 -0.0181 0.000000e+00        -0.0254        -0.0181 0.000000e+00           True                True    True          False
+702.4s 566 controls                     noisy                     clean       1.0     6000    -0.0074 -0.0090 -0.0058 0.000000e+00        -0.0094        -0.0057 0.000000e+00           True                True    True          False
+702.4s 567 controls                  lr_noisy                  lr_clean       1.0     6000    -0.1330 -0.1425 -0.1235 0.000000e+00        -0.1432        -0.1226 0.000000e+00           True                True    True          False
+702.4s 568 controls                  lr_clean                   clean64       1.0     6000    -0.0044 -0.0054 -0.0034 0.000000e+00        -0.0056        -0.0033 0.000000e+00           True                True    True          False
+702.4s 569 idloss            v3_id_denoised          v3_ctrl_denoised       0.5     6000     0.0006  0.0001  0.0011 1.750000e-02        -0.0000         0.0013 1.050000e-01          False               False   False           True
+702.4s 570 lowres_idloss                  lr_v3_id                lr_v3_ctrl       0.5     6000     0.0034  0.0025  0.0043 1.050000e-13         0.0024         0.0045 1.260000e-12           True                True    True          False
+702.4s 571 idloss            v3_id_denoised          v3_ctrl_denoised       1.0     6000     0.0006 -0.0000  0.0012 5.970000e-02        -0.0001         0.0013 1.790000e-01          False               False   False           True
+702.4s 572 lowres_idloss                  lr_v3_id                lr_v3_ctrl       1.0     6000     0.0016  0.0010  0.0022 3.520000e-07         0.0010         0.0024 3.110000e-06           True                True    True          False
+702.4s 573 idloss            v3_id_denoised          v3_ctrl_denoised       1.5     6000     0.0020  0.0012  0.0029 5.010000e-06         0.0012         0.0030 5.010000e-05           True                True    True          False
+702.4s 574 lowres_idloss                  lr_v3_id                lr_v3_ctrl       1.5     6000     0.0005 -0.0002  0.0011 1.520000e-01        -0.0002         0.0012 3.040000e-01          False               False   False           True
+702.4s 575 idloss            v3_id_denoised          v3_ctrl_denoised       2.0     6000     0.0065  0.0049  0.0082 1.780000e-15         0.0048         0.0083 1.950000e-14           True                True    True          False
+702.4s 576 lowres_idloss                  lr_v3_id                lr_v3_ctrl       2.0     6000     0.0016  0.0006  0.0027 2.240000e-03         0.0006         0.0026 1.120000e-02           True                True    True          False
+702.4s 577 idloss         dncnn_id_denoised     dncnn_idctrl_denoised       0.5     6000     0.0008  0.0004  0.0011 1.170000e-05         0.0004         0.0012 1.050000e-04           True                True    True           True
+702.4s 578 lowres_idloss               lr_dncnn_id           lr_dncnn_idctrl       0.5     6000     0.0018  0.0012  0.0024 1.090000e-09         0.0012         0.0025 1.090000e-08           True                True    True          False
+702.4s 579 idloss         dncnn_id_denoised     dncnn_idctrl_denoised       1.0     6000     0.0005  0.0001  0.0009 2.210000e-02         0.0000         0.0010 1.110000e-01          False               False   False           True
+702.4s 580 lowres_idloss               lr_dncnn_id           lr_dncnn_idctrl       1.0     6000     0.0014  0.0009  0.0019 3.460000e-07         0.0008         0.0021 3.110000e-06           True                True    True          False
+702.4s 581 idloss         dncnn_id_denoised     dncnn_idctrl_denoised       1.5     6000    -0.0001 -0.0005  0.0004 8.230000e-01        -0.0006         0.0005 8.770000e-01          False               False   False           True
+702.4s 582 lowres_idloss               lr_dncnn_id           lr_dncnn_idctrl       1.5     6000     0.0008  0.0002  0.0014 9.960000e-03         0.0002         0.0015 3.980000e-02           True                True    True           True
+702.4s 583 idloss         dncnn_id_denoised     dncnn_idctrl_denoised       2.0     6000     0.0003 -0.0004  0.0009 4.380000e-01        -0.0004         0.0009 8.770000e-01          False               False   False           True
+702.4s 584 lowres_idloss               lr_dncnn_id           lr_dncnn_idctrl       2.0     6000     0.0001 -0.0007  0.0009 7.830000e-01        -0.0007         0.0010 7.830000e-01          False               False   False           True
+702.4s 585 idloss     restormer_id_denoised restormer_idctrl_denoised       0.5     6000     0.0008  0.0004  0.0013 3.020000e-04         0.0004         0.0014 2.110000e-03           True                True    True           True
+702.4s 586 lowres_idloss           lr_restormer_id       lr_restormer_idctrl       0.5     6000     0.0023  0.0016  0.0030 5.680000e-12         0.0016         0.0030 6.250000e-11           True                True    True          False
+702.4s 587 idloss     restormer_id_denoised restormer_idctrl_denoised       1.0     6000     0.0004  0.0000  0.0008 2.870000e-02         0.0000         0.0008 1.150000e-01          False               False   False           True
+702.4s 588 lowres_idloss           lr_restormer_id       lr_restormer_idctrl       1.0     6000     0.0010  0.0004  0.0015 4.910000e-04         0.0005         0.0016 2.940000e-03           True                True    True           True
+702.4s 589 idloss     restormer_id_denoised restormer_idctrl_denoised       1.5     6000     0.0012  0.0006  0.0018 1.410000e-04         0.0005         0.0018 1.130000e-03           True                True    True           True
+702.4s 590 lowres_idloss           lr_restormer_id       lr_restormer_idctrl       1.5     6000     0.0005 -0.0001  0.0010 9.550000e-02        -0.0001         0.0010 2.860000e-01          False               False   False           True
+702.4s 591 idloss     restormer_id_denoised restormer_idctrl_denoised       2.0     6000     0.0056  0.0044  0.0068 0.000000e+00         0.0044         0.0068 0.000000e+00           True                True    True          False
+702.4s 592 lowres_idloss           lr_restormer_id       lr_restormer_idctrl       2.0     6000     0.0028  0.0017  0.0039 5.320000e-07         0.0016         0.0039 3.720000e-06           True                True    True          False
+702.4s 593 idloss_vs_base         dncnn_id_denoised            dncnn_denoised       0.5     6000     0.0013  0.0007  0.0018 8.800000e-06         0.0007         0.0020 4.400000e-05           True                True    True          False
+702.4s 594 idloss_vs_base         dncnn_id_denoised            dncnn_denoised       1.0     6000     0.0009  0.0003  0.0016 7.700000e-03         0.0002         0.0019 3.080000e-02           True                True    True           True
+702.4s 595 idloss_vs_base         dncnn_id_denoised            dncnn_denoised       1.5     6000    -0.0001 -0.0010  0.0008 7.740000e-01        -0.0011         0.0008 1.000000e+00          False               False   False           True
+702.4s 596 idloss_vs_base         dncnn_id_denoised            dncnn_denoised       2.0     6000    -0.0008 -0.0020  0.0004 1.770000e-01        -0.0021         0.0004 5.310000e-01          False               False   False          False
+702.4s 597 idloss_vs_base     restormer_id_denoised        restormer_denoised       1.0     6000     0.0001 -0.0003  0.0004 7.610000e-01        -0.0003         0.0005 1.000000e+00          False               False   False           True
+702.4s 598 classical_lowres                lr_median3                  lr_noisy       1.0     6000     0.0810  0.0716  0.0905 0.000000e+00         0.0701         0.0907 0.000000e+00           True                True    True          False
+702.4s 599 classical_lowres                   lr_bm3d                  lr_noisy       1.0      800     0.0823  0.0574  0.1071 8.360000e-11         0.0575         0.1100 1.670000e-10           True                True    True          False
+702.4s 600 classical_lowres                lr_median3                   lr_bm3d       1.0      800     0.0126 -0.0019  0.0270 8.780000e-02        -0.0024         0.0269 8.780000e-02          False               False   False          False
+702.4s 601 classical224                  med3_224                     noisy       1.0     6000     0.0058  0.0043  0.0073 9.100000e-14         0.0042         0.0076 9.100000e-14           True                True    True          False
+702.4s 602 dl_vs_classical_lowres                  lr_dncnn                lr_median3       1.0     6000     0.0396  0.0347  0.0446 0.000000e+00         0.0343         0.0452 0.000000e+00           True                True    True          False
+702.4s 603 dl_vs_classical_lowres                  lr_dncnn                   lr_bm3d       1.0      800     0.0539  0.0391  0.0686 8.540000e-13         0.0393         0.0688 4.220000e-12           True                True    True          False
+702.4s 604 dl_vs_classical224            dncnn_denoised                  med3_224       1.0     6000    -0.0108 -0.0129 -0.0086 0.000000e+00        -0.0137        -0.0084 0.000000e+00           True                True    True          False
+702.4s 605 dl_vs_classical_lowres               lr_dncnn_id                lr_median3       1.0     6000     0.0420  0.0371  0.0470 0.000000e+00         0.0367         0.0477 0.000000e+00           True                True    True          False
+702.4s 606 dl_vs_classical_lowres               lr_dncnn_id                   lr_bm3d       1.0      800     0.0553  0.0404  0.0702 3.790000e-13         0.0403         0.0709 2.280000e-12           True                True    True          False
+702.4s 607 dl_vs_classical224         dncnn_id_denoised                  med3_224       1.0     6000    -0.0098 -0.0119 -0.0078 0.000000e+00        -0.0125        -0.0076 0.000000e+00           True                True    True          False
+702.4s 608 dl_vs_classical_lowres           lr_restormer_id                lr_median3       1.0     6000     0.0420  0.0371  0.0469 0.000000e+00         0.0367         0.0476 0.000000e+00           True                True    True          False
+702.4s 609 dl_vs_classical_lowres           lr_restormer_id                   lr_bm3d       1.0      800     0.0542  0.0392  0.0691 1.150000e-12         0.0399         0.0697 4.220000e-12           True                True    True          False
+702.4s 610 dl_vs_classical224     restormer_id_denoised                  med3_224       1.0     6000    -0.0129 -0.0153 -0.0105 0.000000e+00        -0.0158        -0.0104 0.000000e+00           True                True    True          False
+702.4s 611 dl_vs_classical_lowres                  lr_v3_id                lr_median3       1.0     6000     0.0419  0.0369  0.0469 0.000000e+00         0.0367         0.0476 0.000000e+00           True                True    True          False
+702.4s 612 dl_vs_classical_lowres                  lr_v3_id                   lr_bm3d       1.0      800     0.0552  0.0401  0.0703 8.450000e-13         0.0400         0.0709 4.220000e-12           True                True    True          False
+702.4s 613 dl_vs_classical224            v3_id_denoised                  med3_224       1.0     6000    -0.0153 -0.0179 -0.0127 0.000000e+00        -0.0185        -0.0126 0.000000e+00           True                True    True          False
+702.4s 614 dl_vs_classical_lowres                 lr_nafnet                lr_median3       1.0     6000     0.0400  0.0351  0.0448 0.000000e+00         0.0348         0.0454 0.000000e+00           True                True    True          False
+702.4s 615 dl_vs_classical_lowres                 lr_nafnet                   lr_bm3d       1.0      800     0.0540  0.0390  0.0689 1.420000e-12         0.0393         0.0689 4.220000e-12           True                True    True          False
+702.4s 616 dl_vs_classical224           nafnet_denoised                  med3_224       1.0     6000    -0.0123 -0.0146 -0.0100 0.000000e+00        -0.0152        -0.0099 0.000000e+00           True                True    True          False
+702.4s 617 dl_vs_classical_lowres               lr_proposed                lr_median3       1.0     6000     0.0378  0.0330  0.0426 0.000000e+00         0.0329         0.0431 0.000000e+00           True                True    True          False
+702.4s 618 dl_vs_classical_lowres               lr_proposed                   lr_bm3d       1.0      800     0.0537  0.0387  0.0686 1.890000e-12         0.0387         0.0693 4.220000e-12           True                True    True          False
+702.4s 619 dl_vs_classical224         proposed_denoised                  med3_224       1.0     6000    -0.0139 -0.0163 -0.0115 0.000000e+00        -0.0170        -0.0113 0.000000e+00           True                True    True          False
+702.4s 620 classical_grid_lowres               lr_med3_g07                lr_median3       1.0     6000    -0.0318 -0.0365 -0.0272 0.000000e+00        -0.0369        -0.0268 0.000000e+00           True                True    True          False
+702.4s 621 classical_grid_lowres               lr_med3_g07                  lr_noisy       1.0     6000     0.0492  0.0391  0.0593 0.000000e+00         0.0380         0.0599 0.000000e+00           True                True    True          False
+702.4s 622 dl_vs_classical_grid_lowres                  lr_dncnn               lr_med3_g07       1.0     6000     0.0715  0.0646  0.0783 0.000000e+00         0.0641         0.0795 0.000000e+00           True                True    True          False
+702.4s 623 dl_vs_classical_grid_lowres               lr_dncnn_id               lr_med3_g07       1.0     6000     0.0739  0.0670  0.0808 0.000000e+00         0.0665         0.0817 0.000000e+00           True                True    True          False
+702.4s 624 dl_vs_classical_grid_lowres           lr_restormer_id               lr_med3_g07       1.0     6000     0.0739  0.0670  0.0807 0.000000e+00         0.0664         0.0817 0.000000e+00           True                True    True          False
+702.4s 625 dl_vs_classical_grid_lowres                  lr_v3_id               lr_med3_g07       1.0     6000     0.0737  0.0669  0.0806 0.000000e+00         0.0664         0.0814 0.000000e+00           True                True    True          False
+702.4s 626 dl_vs_classical_grid_lowres               lr_proposed               lr_med3_g07       1.0     6000     0.0696  0.0628  0.0764 0.000000e+00         0.0618         0.0777 0.000000e+00           True                True    True          False
+702.4s 627 classical_grid_lowres               lr_med3_g10                lr_median3       1.0     6000    -0.0878 -0.0961 -0.0795 0.000000e+00        -0.0969        -0.0791 0.000000e+00           True                True    True          False
+702.4s 628 classical_grid_lowres               lr_med3_g10                  lr_noisy       1.0     6000    -0.0068 -0.0183  0.0048 2.520000e-01        -0.0199         0.0060 2.520000e-01          False               False   False          False
+702.4s 629 dl_vs_classical_grid_lowres                  lr_dncnn               lr_med3_g10       1.0     6000     0.1274  0.1181  0.1367 0.000000e+00         0.1171         0.1380 0.000000e+00           True                True    True          False
+702.4s 630 dl_vs_classical_grid_lowres               lr_dncnn_id               lr_med3_g10       1.0     6000     0.1298  0.1205  0.1392 0.000000e+00         0.1197         0.1404 0.000000e+00           True                True    True          False
+702.4s 631 dl_vs_classical_grid_lowres           lr_restormer_id               lr_med3_g10       1.0     6000     0.1298  0.1205  0.1391 0.000000e+00         0.1197         0.1405 0.000000e+00           True                True    True          False
+702.4s 632 dl_vs_classical_grid_lowres                  lr_v3_id               lr_med3_g10       1.0     6000     0.1297  0.1204  0.1390 0.000000e+00         0.1197         0.1401 0.000000e+00           True                True    True          False
+702.4s 633 dl_vs_classical_grid_lowres               lr_proposed               lr_med3_g10       1.0     6000     0.1256  0.1163  0.1348 0.000000e+00         0.1153         0.1361 0.000000e+00           True                True    True          False
+702.4s 634 classical_grid_lowres                   lr_med5                lr_median3       1.0     6000    -0.1429 -0.1534 -0.1324 0.000000e+00        -0.1546        -0.1312 0.000000e+00           True                True    True          False
+702.4s 635 classical_grid_lowres                   lr_med5                  lr_noisy       1.0     6000    -0.0618 -0.0748 -0.0489 0.000000e+00        -0.0765        -0.0475 0.000000e+00           True                True    True          False
+702.4s 636 dl_vs_classical_grid_lowres                  lr_dncnn                   lr_med5       1.0     6000     0.1825  0.1715  0.1935 0.000000e+00         0.1695         0.1950 0.000000e+00           True                True    True          False
+702.4s 637 dl_vs_classical_grid_lowres               lr_dncnn_id                   lr_med5       1.0     6000     0.1849  0.1739  0.1959 0.000000e+00         0.1721         0.1973 0.000000e+00           True                True    True          False
+702.4s 638 dl_vs_classical_grid_lowres           lr_restormer_id                   lr_med5       1.0     6000     0.1849  0.1739  0.1959 0.000000e+00         0.1720         0.1975 0.000000e+00           True                True    True          False
+702.4s 639 dl_vs_classical_grid_lowres                  lr_v3_id                   lr_med5       1.0     6000     0.1848  0.1738  0.1958 0.000000e+00         0.1720         0.1971 0.000000e+00           True                True    True          False
+702.4s 640 dl_vs_classical_grid_lowres               lr_proposed                   lr_med5       1.0     6000     0.1806  0.1697  0.1916 0.000000e+00         0.1682         0.1930 0.000000e+00           True                True    True          False
+702.4s 641 classical_grid_lowres               lr_med5_g07                lr_median3       1.0     6000    -0.1824 -0.1943 -0.1705 0.000000e+00        -0.1953        -0.1690 0.000000e+00           True                True    True          False
+702.4s 642 classical_grid_lowres               lr_med5_g07                  lr_noisy       1.0     6000    -0.1014 -0.1155 -0.0872 0.000000e+00        -0.1172        -0.0862 0.000000e+00           True                True    True          False
+702.4s 643 dl_vs_classical_grid_lowres                  lr_dncnn               lr_med5_g07       1.0     6000     0.2220  0.2099  0.2341 0.000000e+00         0.2082         0.2356 0.000000e+00           True                True    True          False
+702.4s 644 dl_vs_classical_grid_lowres               lr_dncnn_id               lr_med5_g07       1.0     6000     0.2244  0.2124  0.2365 0.000000e+00         0.2108         0.2380 0.000000e+00           True                True    True          False
+702.4s 645 dl_vs_classical_grid_lowres           lr_restormer_id               lr_med5_g07       1.0     6000     0.2244  0.2124  0.2365 0.000000e+00         0.2109         0.2378 0.000000e+00           True                True    True          False
+702.4s 646 dl_vs_classical_grid_lowres                  lr_v3_id               lr_med5_g07       1.0     6000     0.2243  0.2122  0.2364 0.000000e+00         0.2109         0.2379 0.000000e+00           True                True    True          False
+702.4s 647 dl_vs_classical_grid_lowres               lr_proposed               lr_med5_g07       1.0     6000     0.2202  0.2081  0.2322 0.000000e+00         0.2063         0.2335 0.000000e+00           True                True    True          False
+702.4s 648 classical_grid_lowres              lr_med3_nlm6                lr_median3       1.0     6000    -0.0720 -0.0796 -0.0644 0.000000e+00        -0.0798        -0.0639 0.000000e+00           True                True    True          False
+702.4s 649 classical_grid_lowres              lr_med3_nlm6                  lr_noisy       1.0     6000     0.0091 -0.0019  0.0200 1.040000e-01        -0.0033         0.0208 2.080000e-01          False               False   False          False
+702.4s 650 dl_vs_classical_grid_lowres                  lr_dncnn              lr_med3_nlm6       1.0     6000     0.1116  0.1029  0.1203 0.000000e+00         0.1018         0.1207 0.000000e+00           True                True    True          False
+702.4s 651 dl_vs_classical_grid_lowres               lr_dncnn_id              lr_med3_nlm6       1.0     6000     0.1140  0.1053  0.1227 0.000000e+00         0.1042         0.1232 0.000000e+00           True                True    True          False
+702.4s 652 dl_vs_classical_grid_lowres           lr_restormer_id              lr_med3_nlm6       1.0     6000     0.1140  0.1053  0.1227 0.000000e+00         0.1041         0.1233 0.000000e+00           True                True    True          False
+702.4s 653 dl_vs_classical_grid_lowres                  lr_v3_id              lr_med3_nlm6       1.0     6000     0.1139  0.1051  0.1226 0.000000e+00         0.1041         0.1233 0.000000e+00           True                True    True          False
+702.4s 654 dl_vs_classical_grid_lowres               lr_proposed              lr_med3_nlm6       1.0     6000     0.1097  0.1011  0.1183 0.000000e+00         0.0998         0.1195 0.000000e+00           True                True    True          False
+702.4s 655 classical_grid_lowres             lr_med3_nlm12                lr_median3       1.0     6000    -0.1999 -0.2123 -0.1875 0.000000e+00        -0.2137        -0.1865 0.000000e+00           True                True    True          False
+702.4s 656 classical_grid_lowres             lr_med3_nlm12                  lr_noisy       1.0     6000    -0.1188 -0.1331 -0.1046 0.000000e+00        -0.1355        -0.1036 0.000000e+00           True                True    True          False
+702.4s 657 dl_vs_classical_grid_lowres                  lr_dncnn             lr_med3_nlm12       1.0     6000     0.2395  0.2271  0.2519 0.000000e+00         0.2254         0.2536 0.000000e+00           True                True    True          False
+702.4s 658 dl_vs_classical_grid_lowres               lr_dncnn_id             lr_med3_nlm12       1.0     6000     0.2419  0.2295  0.2543 0.000000e+00         0.2284         0.2558 0.000000e+00           True                True    True          False
+702.4s 659 dl_vs_classical_grid_lowres           lr_restormer_id             lr_med3_nlm12       1.0     6000     0.2419  0.2295  0.2543 0.000000e+00         0.2281         0.2560 0.000000e+00           True                True    True          False
+702.4s 660 dl_vs_classical_grid_lowres                  lr_v3_id             lr_med3_nlm12       1.0     6000     0.2418  0.2294  0.2542 0.000000e+00         0.2280         0.2559 0.000000e+00           True                True    True          False
+702.4s 661 dl_vs_classical_grid_lowres               lr_proposed             lr_med3_nlm12       1.0     6000     0.2377  0.2253  0.2500 0.000000e+00         0.2237         0.2517 0.000000e+00           True                True    True          False
+702.4s 662 classical_grid_224              med3_g07_224                  med3_224       1.0     6000    -0.0005 -0.0007 -0.0003 4.210000e-05        -0.0008        -0.0002 4.210000e-05           True                True    True           True
+702.4s 663 classical_grid_224              med3_g07_224                     noisy       1.0     6000     0.0053  0.0038  0.0069 1.210000e-11         0.0036         0.0072 4.860000e-11           True                True    True          False
+702.4s 664 dl_vs_classical_grid_224            dncnn_denoised              med3_g07_224       1.0     6000    -0.0103 -0.0124 -0.0082 0.000000e+00        -0.0131        -0.0079 0.000000e+00           True                True    True          False
+702.4s 665 dl_vs_classical_grid_224         dncnn_id_denoised              med3_g07_224       1.0     6000    -0.0093 -0.0113 -0.0074 0.000000e+00        -0.0119        -0.0071 0.000000e+00           True                True    True          False
+702.4s 666 dl_vs_classical_grid_224     restormer_id_denoised              med3_g07_224       1.0     6000    -0.0124 -0.0148 -0.0100 0.000000e+00        -0.0153        -0.0100 0.000000e+00           True                True    True          False
+702.4s 667 dl_vs_classical_grid_224         proposed_denoised              med3_g07_224       1.0     6000    -0.0134 -0.0158 -0.0111 0.000000e+00        -0.0165        -0.0108 0.000000e+00           True                True    True          False
+702.4s 668 classical_grid_224                  med5_224                  med3_224       1.0     6000    -0.0020 -0.0026 -0.0014 2.230000e-11        -0.0028        -0.0014 6.690000e-11           True                True    True          False
+702.4s 669 classical_grid_224                  med5_224                     noisy       1.0     6000     0.0038  0.0022  0.0054 2.980000e-06         0.0020         0.0057 5.960000e-06           True                True    True          False
+702.4s 670 dl_vs_classical_grid_224            dncnn_denoised                  med5_224       1.0     6000    -0.0088 -0.0108 -0.0068 0.000000e+00        -0.0116        -0.0063 0.000000e+00           True                True    True          False
+702.4s 671 dl_vs_classical_grid_224         dncnn_id_denoised                  med5_224       1.0     6000    -0.0078 -0.0097 -0.0059 8.880000e-16        -0.0103        -0.0056 8.880000e-16           True                True    True          False
+702.4s 672 dl_vs_classical_grid_224     restormer_id_denoised                  med5_224       1.0     6000    -0.0109 -0.0132 -0.0085 0.000000e+00        -0.0137        -0.0084 0.000000e+00           True                True    True          False
+702.4s 673 dl_vs_classical_grid_224         proposed_denoised                  med5_224       1.0     6000    -0.0119 -0.0142 -0.0096 0.000000e+00        -0.0149        -0.0094 0.000000e+00           True                True    True          False
+702.4s 674 aa_sensitivity              identity64aa                     noisy       1.0     6000    -0.0047 -0.0063 -0.0031 1.140000e-08        -0.0064        -0.0030 8.010000e-08           True                True    True          False
+702.4s 675 aa_sensitivity              identity64aa       identity64_denoised       1.0     6000     0.0128  0.0099  0.0158 0.000000e+00         0.0098         0.0163 0.000000e+00           True                True    True          False
+702.4s 676 aa_sensitivity                  aa_dncnn                     noisy       1.0     6000    -0.0154 -0.0183 -0.0125 0.000000e+00        -0.0189        -0.0120 0.000000e+00           True                True    True          False
+702.4s 677 aa_sensitivity                  aa_dncnn              identity64aa       1.0     6000    -0.0107 -0.0129 -0.0086 0.000000e+00        -0.0133        -0.0083 0.000000e+00           True                True    True          False
+702.4s 678 aa_sensitivity                  aa_dncnn            dncnn_denoised       1.0     6000    -0.0104 -0.0129 -0.0079 2.220000e-16        -0.0137        -0.0075 3.330000e-15           True                True    True          False
+702.4s 679 aa_sensitivity               aa_dncnn_id                     noisy       1.0     6000    -0.0127 -0.0153 -0.0101 0.000000e+00        -0.0159        -0.0097 0.000000e+00           True                True    True          False
+702.4s 680 aa_sensitivity               aa_dncnn_id              identity64aa       1.0     6000    -0.0081 -0.0098 -0.0063 0.000000e+00        -0.0103        -0.0061 0.000000e+00           True                True    True          False
+702.4s 681 aa_sensitivity               aa_dncnn_id         dncnn_id_denoised       1.0     6000    -0.0087 -0.0110 -0.0064 1.240000e-13        -0.0116        -0.0060 1.240000e-12           True                True    True          False
+702.4s 682 aa_sensitivity           aa_dncnn_idctrl                     noisy       1.0     6000    -0.0146 -0.0175 -0.0118 0.000000e+00        -0.0180        -0.0113 0.000000e+00           True                True    True          False
+702.4s 683 aa_sensitivity           aa_dncnn_idctrl              identity64aa       1.0     6000    -0.0100 -0.0120 -0.0079 0.000000e+00        -0.0125        -0.0077 0.000000e+00           True                True    True          False
+702.4s 684 aa_sensitivity           aa_dncnn_idctrl     dncnn_idctrl_denoised       1.0     6000    -0.0101 -0.0126 -0.0077 6.660000e-16        -0.0133        -0.0073 8.660000e-15           True                True    True          False
+702.4s 685 aa_sensitivity           aa_restormer_id                     noisy       1.0     6000    -0.0100 -0.0124 -0.0076 6.660000e-16        -0.0128        -0.0073 8.660000e-15           True                True    True          False
+702.4s 686 aa_sensitivity           aa_restormer_id              identity64aa       1.0     6000    -0.0053 -0.0070 -0.0037 2.880000e-10        -0.0075        -0.0034 2.300000e-09           True                True    True          False
+702.4s 687 aa_sensitivity           aa_restormer_id     restormer_id_denoised       1.0     6000    -0.0029 -0.0054 -0.0005 1.930000e-02        -0.0059        -0.0001 3.860000e-02           True                True    True          False
+702.4s 688 aa_sensitivity       aa_restormer_idctrl                     noisy       1.0     6000    -0.0130 -0.0157 -0.0102 0.000000e+00        -0.0163        -0.0098 0.000000e+00           True                True    True          False
+702.4s 689 aa_sensitivity       aa_restormer_idctrl              identity64aa       1.0     6000    -0.0083 -0.0103 -0.0063 2.220000e-16        -0.0109        -0.0060 3.330000e-15           True                True    True          False
+702.4s 690 aa_sensitivity       aa_restormer_idctrl restormer_idctrl_denoised       1.0     6000    -0.0055 -0.0082 -0.0027 9.040000e-05        -0.0088        -0.0022 3.620000e-04           True                True    True          False
+702.4s 691 aa_sensitivity                  aa_v3_id                     noisy       1.0     6000    -0.0134 -0.0162 -0.0107 0.000000e+00        -0.0168        -0.0103 0.000000e+00           True                True    True          False
+702.4s 692 aa_sensitivity                  aa_v3_id              identity64aa       1.0     6000    -0.0088 -0.0106 -0.0069 0.000000e+00        -0.0113        -0.0066 0.000000e+00           True                True    True          False
+702.4s 693 aa_sensitivity                  aa_v3_id            v3_id_denoised       1.0     6000    -0.0039 -0.0066 -0.0013 3.270000e-03        -0.0071        -0.0008 9.820000e-03           True                True    True          False
+702.4s 694 aa_sensitivity                aa_v3_ctrl                     noisy       1.0     6000    -0.0172 -0.0203 -0.0141 0.000000e+00        -0.0210        -0.0135 0.000000e+00           True                True    True          False
+702.4s 695 aa_sensitivity                aa_v3_ctrl              identity64aa       1.0     6000    -0.0126 -0.0149 -0.0102 0.000000e+00        -0.0156        -0.0099 0.000000e+00           True                True    True          False
+702.4s 696 aa_sensitivity                aa_v3_ctrl          v3_ctrl_denoised       1.0     6000    -0.0071 -0.0101 -0.0041 3.590000e-06        -0.0109        -0.0036 1.800000e-05           True                True    True          False
+702.4s 697 aa_sensitivity                 aa_nafnet                     noisy       1.0     6000    -0.0153 -0.0182 -0.0124 0.000000e+00        -0.0189        -0.0120 0.000000e+00           True                True    True          False
+702.4s 698 aa_sensitivity                 aa_nafnet              identity64aa       1.0     6000    -0.0106 -0.0128 -0.0085 0.000000e+00        -0.0134        -0.0082 0.000000e+00           True                True    True          False
+702.4s 699 aa_sensitivity                 aa_nafnet           nafnet_denoised       1.0     6000    -0.0088 -0.0115 -0.0061 1.220000e-10        -0.0120        -0.0058 1.100000e-09           True                True    True          False
+702.4s 700 aa_sensitivity               aa_proposed                     noisy       1.0     6000    -0.0088 -0.0111 -0.0065 9.730000e-14        -0.0113        -0.0062 1.070000e-12           True                True    True          False
+702.4s 701 aa_sensitivity               aa_proposed              identity64aa       1.0     6000    -0.0041 -0.0057 -0.0026 2.360000e-07        -0.0059        -0.0025 1.420000e-06           True                True    True          False
+702.4s 702 aa_sensitivity               aa_proposed         proposed_denoised       1.0     6000    -0.0007 -0.0025  0.0012 4.710000e-01        -0.0030         0.0015 4.710000e-01          False               False   False          False
+702.4s 703 gan_vs_others         proposed_denoised         baseline_denoised       1.0     6000     0.0256  0.0218  0.0294 0.000000e+00         0.0214         0.0300 0.000000e+00           True                True    True          False
+702.4s 704 gan_vs_others_lowres               lr_proposed               lr_baseline       1.0     6000     0.0276  0.0235  0.0316 0.000000e+00         0.0232         0.0323 0.000000e+00           True                True    True          False
+702.4s 705 gan_vs_others         proposed_denoised            dncnn_denoised       1.0     6000    -0.0031 -0.0046 -0.0016 4.530000e-05        -0.0048        -0.0016 1.810000e-04           True                True    True          False
+702.4s 706 gan_vs_others_lowres               lr_proposed                  lr_dncnn       1.0     6000    -0.0019 -0.0035 -0.0002 2.480000e-02        -0.0035        -0.0001 2.480000e-02           True                True    True          False
+702.4s 707 gan_vs_others         proposed_denoised           nafnet_denoised       1.0     6000    -0.0016 -0.0032 -0.0000 4.630000e-02        -0.0035         0.0001 1.390000e-01          False               False   False          False
+702.4s 708 gan_vs_others_lowres               lr_proposed                 lr_nafnet       1.0     6000    -0.0022 -0.0037 -0.0007 4.230000e-03        -0.0039        -0.0006 8.460000e-03           True                True    True          False
+702.4s 709 gan_vs_others         proposed_denoised        restormer_denoised       1.0     6000    -0.0010 -0.0029  0.0009 3.020000e-01        -0.0034         0.0012 3.020000e-01          False               False   False          False
+702.4s 710 gan_vs_others_lowres               lr_proposed              lr_restormer       1.0     6000    -0.0030 -0.0045 -0.0015 7.230000e-05        -0.0045        -0.0014 2.890000e-04           True                True    True          False
+702.4s 711 gan_vs_others         proposed_denoised          v3_ctrl_denoised       1.0     6000     0.0020  0.0000  0.0039 4.730000e-02        -0.0001         0.0042 1.390000e-01          False               False   False          False
+702.4s 712 gan_vs_others_lowres               lr_proposed                lr_v3_ctrl       1.0     6000    -0.0025 -0.0040 -0.0010 1.100000e-03        -0.0041        -0.0009 3.300000e-03           True                True    True          False
+702.4s 713 
+702.4s 714 [frozen:vggface2] Stabilite de l'AUC sur 3 realisations du bruit :
+702.4s 715 condition  n_seeds  AUC_mean  AUC_sd  AUC_min  AUC_max
+702.4s 716 noisy        3    0.9856  0.0005   0.9852   0.9861
+702.4s 717 identity64_denoised        3    0.9686  0.0013   0.9677   0.9701
+702.4s 718 dncnn_denoised        3    0.9808  0.0008   0.9802   0.9817
+702.4s 719 dncnn_id_denoised        3    0.9817  0.0010   0.9811   0.9828
+702.4s 720 dncnn_idctrl_denoised        3    0.9812  0.0008   0.9807   0.9821
+702.4s 721 restormer_id_denoised        3    0.9786  0.0020   0.9769   0.9808
+702.4s 722 restormer_idctrl_denoised        3    0.9779  0.0021   0.9760   0.9802
+702.4s 723 v3_id_denoised        3    0.9766  0.0026   0.9747   0.9795
+702.4s 724 v3_ctrl_denoised        3    0.9762  0.0028   0.9742   0.9794
+702.4s 725 nafnet_denoised        3    0.9787  0.0019   0.9768   0.9807
+702.4s 726 proposed_denoised        3    0.9772  0.0007   0.9766   0.9781
+702.4s 727 lr_noisy        3    0.8538  0.0018   0.8517   0.8551
+702.4s 728 lr_dncnn        3    0.9732  0.0011   0.9724   0.9745
+702.4s 729 lr_dncnn_id        3    0.9758  0.0010   0.9748   0.9768
+702.4s 730 lr_dncnn_idctrl        3    0.9742  0.0010   0.9734   0.9753
+702.4s 731 lr_restormer_id        3    0.9760  0.0011   0.9748   0.9770
+702.4s 732 lr_restormer_idctrl        3    0.9748  0.0010   0.9738   0.9757
+702.4s 733 lr_v3_id        3    0.9753  0.0008   0.9747   0.9762
+702.4s 734 lr_v3_ctrl        3    0.9736  0.0009   0.9731   0.9746
+702.4s 735 lr_nafnet        3    0.9734  0.0010   0.9727   0.9746
+702.4s 736 lr_proposed        3    0.9724  0.0017   0.9705   0.9738
+702.4s 737 identity64aa        3    0.9806  0.0006   0.9801   0.9813
+702.4s 738 med3_224        3    0.9911  0.0002   0.9909   0.9913
+702.4s 739 lr_median3        3    0.9323  0.0015   0.9307   0.9335
+702.4s 740 aa_dncnn        3    0.9703  0.0005   0.9698   0.9707
+702.4s 741 aa_dncnn_id        3    0.9732  0.0007   0.9724   0.9737
+702.4s 742 aa_dncnn_idctrl        3    0.9712  0.0006   0.9705   0.9716
+702.4s 743 aa_restormer_id        3    0.9753  0.0001   0.9752   0.9755
+702.4s 744 aa_restormer_idctrl        3    0.9726  0.0003   0.9722   0.9727
+702.4s 745 aa_v3_id        3    0.9721  0.0006   0.9717   0.9728
+702.4s 746 aa_v3_ctrl        3    0.9687  0.0008   0.9679   0.9695
+702.4s 747 aa_nafnet        3    0.9702  0.0003   0.9698   0.9704
+702.4s 748 aa_proposed        3    0.9763  0.0002   0.9761   0.9764
+702.4s 749 lr_med3_g07        3    0.8993  0.0021   0.8969   0.9009
+702.4s 750 lr_med3_g10        3    0.8435  0.0014   0.8423   0.8450
+702.4s 751 lr_med5        3    0.7903  0.0004   0.7899   0.7907
+702.4s 752 lr_med5_g07        3    0.7489  0.0014   0.7476   0.7504
+702.4s 753 lr_med3_nlm6        3    0.8601  0.0014   0.8585   0.8611
+702.4s 754 lr_med3_nlm12        3    0.7374  0.0040   0.7329   0.7405
+702.4s 755 med3_g07_224        3    0.9905  0.0002   0.9904   0.9907
+702.4s 756 med5_224        3    0.9891  0.0002   0.9890   0.9894
+702.4s 757 [frozen:vggface2] Effet de la perte d'identite (sev 1) par graine de bruit :
+702.4s 758 contraste          dAUC_par_graine  moyenne  meme_signe
+702.4s 759 v3_id - v3_ctrl [0.0006, 0.0005, 0.0001]   0.0004        True
+702.4s 760 dncnn_id - dncnn_idctrl [0.0005, 0.0004, 0.0007]   0.0005        True
+702.4s 761 restormer_id - restormer_idctrl [0.0004, 0.0009, 0.0007]   0.0007        True
+702.8s 762 
+702.8s 763 [frozen:vggface2] Decomposition (sev 1) : recovery224 = (AUC_den - AUC_identity64)/(AUC_clean64 - AUC_identity64) ; recovery_lowres = (AUC_lr_den - AUC_lr_noisy)/(AUC_lr_clean - AUC_lr_noisy) :
+702.8s 764 denoiser  AUC_clean64  AUC_identity64  AUC_noisy  AUC_den224  AUC_lr_clean  AUC_lr_noisy  AUC_lr_den  recovery224  recovery_lowres
+702.8s 765 baseline       0.9891          0.9677     0.9852      0.9515        0.9847        0.8517      0.9430      -0.7568           0.6860
+702.8s 766 baseline_ft       0.9891          0.9677     0.9852      0.9708        0.9847        0.8517      0.9647       0.1457           0.8493
+702.8s 767 dncnn       0.9891          0.9677     0.9852      0.9802        0.9847        0.8517      0.9724       0.5843           0.9074
+702.8s 768 dncnn_ft       0.9891          0.9677     0.9852      0.9810        0.9847        0.8517      0.9738       0.6225           0.9181
+702.8s 769 dncnn_id       0.9891          0.9677     0.9852      0.9811        0.9847        0.8517      0.9748       0.6285           0.9256
+702.8s 770 dncnn_idctrl       0.9891          0.9677     0.9852      0.9807        0.9847        0.8517      0.9734       0.6066           0.9151
+702.8s 771 nafnet       0.9891          0.9677     0.9852      0.9787        0.9847        0.8517      0.9727       0.5131           0.9100
+702.8s 772 nafnet_ft       0.9891          0.9677     0.9852      0.9788        0.9847        0.8517      0.9735       0.5199           0.9159
+702.8s 773 proposed       0.9891          0.9677     0.9852      0.9771        0.9847        0.8517      0.9705       0.4378           0.8934
+702.8s 774 proposed_ft       0.9891          0.9677     0.9852      0.9770        0.9847        0.8517      0.9709       0.4335           0.8962
+702.8s 775 restormer       0.9891          0.9677     0.9852      0.9780        0.9847        0.8517      0.9735       0.4841           0.9159
+702.8s 776 restormer_ft       0.9891          0.9677     0.9852      0.9780        0.9847        0.8517      0.9737       0.4819           0.9173
+702.8s 777 restormer_id       0.9891          0.9677     0.9852      0.9781        0.9847        0.8517      0.9748       0.4868           0.9254
+702.8s 778 restormer_idctrl       0.9891          0.9677     0.9852      0.9777        0.9847        0.8517      0.9738       0.4662           0.9180
+702.8s 779 v3_ctrl       0.9891          0.9677     0.9852      0.9751        0.9847        0.8517      0.9731       0.3452           0.9124
+702.8s 780 v3_ctrl_ft       0.9891          0.9677     0.9852      0.9750        0.9847        0.8517      0.9733       0.3428           0.9143
+702.8s 781 v3_id       0.9891          0.9677     0.9852      0.9757        0.9847        0.8517      0.9747       0.3727           0.9246
+702.8s 782 v3_id_ft       0.9891          0.9677     0.9852      0.9757        0.9847        0.8517      0.9734       0.3746           0.9150
+702.8s 783 v3_mse       0.9891          0.9677     0.9852      0.9754        0.9847        0.8517      0.9724       0.3612           0.9078
+702.8s 784 v3_mse_ft       0.9891          0.9677     0.9852      0.9754        0.9847        0.8517      0.9737       0.3619           0.9174
+730.5s 785 
+730.5s 786 [frozen:vggface2] Similarite d'identite (cos entre image traitee et MEME image propre), differences appariees (identite-loss seulement) :
+730.5s 787 family                     A                         B  severity  d_idCos(A-B)   ci_lo   ci_hi      p  p_holm
+730.5s 788 idloss        v3_id_denoised          v3_ctrl_denoised       0.5        0.0017  0.0014  0.0019 0.0005   0.006
+730.5s 789 lowres_idloss              lr_v3_id                lr_v3_ctrl       0.5        0.0156  0.0152  0.0161 0.0005   0.006
+730.5s 790 idloss        v3_id_denoised          v3_ctrl_denoised       1.0        0.0035  0.0032  0.0039 0.0005   0.006
+730.5s 791 lowres_idloss              lr_v3_id                lr_v3_ctrl       1.0        0.0051  0.0047  0.0054 0.0005   0.006
+730.5s 792 idloss        v3_id_denoised          v3_ctrl_denoised       1.5        0.0095  0.0091  0.0100 0.0005   0.006
+730.5s 793 lowres_idloss              lr_v3_id                lr_v3_ctrl       1.5       -0.0026 -0.0029 -0.0023 0.0005   0.006
+730.5s 794 idloss        v3_id_denoised          v3_ctrl_denoised       2.0        0.0173  0.0167  0.0179 0.0005   0.006
+730.5s 795 lowres_idloss              lr_v3_id                lr_v3_ctrl       2.0        0.0062  0.0057  0.0067 0.0005   0.006
+730.5s 796 idloss     dncnn_id_denoised     dncnn_idctrl_denoised       0.5        0.0052  0.0050  0.0054 0.0005   0.006
+730.5s 797 lowres_idloss           lr_dncnn_id           lr_dncnn_idctrl       0.5        0.0103  0.0100  0.0106 0.0005   0.006
+730.5s 798 idloss     dncnn_id_denoised     dncnn_idctrl_denoised       1.0        0.0000 -0.0002  0.0002 0.9100   0.910
+730.5s 799 lowres_idloss           lr_dncnn_id           lr_dncnn_idctrl       1.0        0.0059  0.0056  0.0061 0.0005   0.006
+730.5s 800 idloss     dncnn_id_denoised     dncnn_idctrl_denoised       1.5       -0.0036 -0.0038 -0.0033 0.0005   0.006
+730.5s 801 lowres_idloss           lr_dncnn_id           lr_dncnn_idctrl       1.5       -0.0028 -0.0031 -0.0025 0.0005   0.006
+730.5s 802 idloss     dncnn_id_denoised     dncnn_idctrl_denoised       2.0       -0.0022 -0.0025 -0.0019 0.0005   0.006
+730.5s 803 lowres_idloss           lr_dncnn_id           lr_dncnn_idctrl       2.0       -0.0018 -0.0022 -0.0014 0.0005   0.006
+730.5s 804 idloss restormer_id_denoised restormer_idctrl_denoised       0.5        0.0041  0.0039  0.0044 0.0005   0.006
+730.5s 805 lowres_idloss       lr_restormer_id       lr_restormer_idctrl       0.5        0.0133  0.0129  0.0137 0.0005   0.006
+730.5s 806 idloss restormer_id_denoised restormer_idctrl_denoised       1.0        0.0042  0.0040  0.0044 0.0005   0.006
+730.5s 807 lowres_idloss       lr_restormer_id       lr_restormer_idctrl       1.0        0.0036  0.0033  0.0039 0.0005   0.006
+730.5s 808 idloss restormer_id_denoised restormer_idctrl_denoised       1.5        0.0077  0.0074  0.0080 0.0005   0.006
+730.5s 809 lowres_idloss       lr_restormer_id       lr_restormer_idctrl       1.5        0.0005  0.0002  0.0008 0.0020   0.006
+730.5s 810 idloss restormer_id_denoised restormer_idctrl_denoised       2.0        0.0148  0.0142  0.0153 0.0005   0.006
+730.5s 811 lowres_idloss       lr_restormer_id       lr_restormer_idctrl       2.0        0.0072  0.0067  0.0077 0.0005   0.006
+731.8s 812 
+731.8s 813 [frozen:vggface2] Termine (fichiers *.csv / .npz / .png / .tex dans /kaggle/working/outputs).
+731.8s 814 Colonnes pairs.csv detectees : ['name', 'imagenum1', 'imagenum2', 'Unnamed: 3']
+732.2s 815 6000 paires LFW chargees (3000 genuines / 3000 impostrices)
+789.4s 816 [frozen:casia] poids telecharges (facenet-pytorch).
+789.4s 817 [frozen:casia] reconnaisseur fige : FaceNet InceptionResnetV1 (CASIA-WebFace, pre-entraine) | independant : True | portee : core
+809.2s 818 [frozen] LFW : 6000 paires, 7701 images uniques, 0 paires ignorees, 3131 groupes (identite de la 1re image).
+809.2s 819 (checkpoint 'frozen_lfw_sims_casia.npz' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+809.4s 820 [frozen:casia] reprise : 104 evaluations deja faites.
+817.6s 821 
+817.6s 822 [frozen:casia] Reconnaisseur : FaceNet InceptionResnetV1 (CASIA-WebFace, pre-entraine)
+817.6s 823 [frozen:casia] Severite 1.0, graine 2026, 6000 paires LFW (IC95 % de DeLong) :
+817.6s 824 n_pairs     AUC  AUC_lo  AUC_hi  TAR@FAR1%  LFW_10fold_acc  LFW_10fold_std   idCos
+817.6s 825 condition
+817.6s 826 clean                         6000  0.8543  0.8449  0.8637     0.2473           77.65            2.08  1.0000
+817.6s 827 clean64                       6000  0.8306  0.8205  0.8408     0.1973           75.02            1.89  0.9368
+817.6s 828 noisy                         6000  0.7732  0.7616  0.7849     0.1327           70.00            1.77  0.7596
+817.6s 829 identity64_denoised           6000  0.6827  0.6694  0.6960     0.0697           62.60            2.20  0.6109
+817.6s 830 dncnn_denoised                6000  0.8015  0.7905  0.8125     0.1583           72.98            1.19  0.8310
+817.6s 831 dncnn_id_denoised             6000  0.7972  0.7861  0.8083     0.1513           71.78            1.48  0.8217
+817.6s 832 dncnn_idctrl_denoised         6000  0.7990  0.7880  0.8101     0.1643           71.67            1.52  0.8302
+817.6s 833 nafnet_denoised               6000  0.7776  0.7660  0.7891     0.1503           70.25            1.84  0.7868
+817.6s 834 proposed_denoised             6000  0.7924  0.7811  0.8036     0.1357           72.15            2.22  0.8190
+817.6s 835 restormer_id_denoised         6000  0.7722  0.7605  0.7839     0.1203           70.50            1.53  0.7788
+817.6s 836 restormer_idctrl_denoised     6000  0.7700  0.7582  0.7817     0.1413           69.70            1.58  0.7734
+817.6s 837 v3_ctrl_denoised              6000  0.7581  0.7461  0.7701     0.1317           68.00            1.23  0.7531
+817.6s 838 v3_id_denoised                6000  0.7644  0.7525  0.7762     0.1243           69.08            1.24  0.7551
+817.6s 839 lr_clean                      6000  0.8155  0.8049  0.8261     0.1553           73.73            1.88  0.8708
+817.6s 840 lr_noisy                      6000  0.6170  0.6028  0.6311     0.0300           58.57            2.18  0.4469
+817.6s 841 lr_dncnn                      6000  0.7938  0.7826  0.8050     0.1647           71.92            2.10  0.7943
+817.6s 842 lr_dncnn_id                   6000  0.8003  0.7893  0.8113     0.1687           72.60            2.22  0.8097
+817.6s 843 lr_dncnn_idctrl               6000  0.7966  0.7855  0.8077     0.1680           72.02            2.08  0.8026
+817.6s 844 lr_nafnet                     6000  0.7838  0.7724  0.7952     0.1430           70.57            2.25  0.7772
+817.6s 845 lr_proposed                   6000  0.7851  0.7737  0.7965     0.1443           71.38            2.29  0.7823
+817.6s 846 lr_restormer_id               6000  0.7930  0.7818  0.8041     0.1370           71.67            2.32  0.7897
+817.6s 847 lr_restormer_idctrl           6000  0.7899  0.7787  0.8012     0.1387           71.68            1.85  0.7869
+817.6s 848 lr_v3_ctrl                    6000  0.7940  0.7828  0.8051     0.1660           71.97            1.89  0.7942
+817.6s 849 lr_v3_id                      6000  0.7969  0.7858  0.8080     0.1750           72.27            2.05  0.7997
+817.6s 850 identity64aa                  6000  0.7771  0.7655  0.7887     0.1343           70.62            2.23  0.7880
+817.6s 851 med3_224                      6000  0.8351  0.8251  0.8452     0.2090           75.90            1.72  0.9568
+817.6s 852 lr_median3                    6000  0.6809  0.6675  0.6943     0.0597           63.53            1.63  0.5799
+817.6s 853 aa_dncnn                      6000  0.7916  0.7803  0.8028     0.1673           71.18            1.92  0.7749
+817.6s 854 aa_dncnn_id                   6000  0.7961  0.7850  0.8072     0.1627           71.05            1.72  0.7913
+817.6s 855 aa_dncnn_idctrl               6000  0.7936  0.7824  0.8048     0.1670           71.63            1.34  0.7805
+817.6s 856 aa_restormer_id               6000  0.7925  0.7813  0.8037     0.1503           71.53            1.83  0.7782
+817.6s 857 aa_restormer_idctrl           6000  0.7894  0.7782  0.8007     0.1533           71.45            1.41  0.7617
+817.6s 858 aa_v3_id                      6000  0.7914  0.7802  0.8026     0.1520           71.48            2.21  0.7822
+817.6s 859 aa_v3_ctrl                    6000  0.7880  0.7767  0.7993     0.1663           71.37            2.18  0.7627
+817.6s 860 aa_nafnet                     6000  0.7847  0.7733  0.7961     0.1483           71.18            1.44  0.7465
+817.6s 861 aa_proposed                   6000  0.7965  0.7853  0.8076     0.1423           72.02            1.97  0.8050
+817.6s 862 lr_med3_g07                   6000  0.6856  0.6723  0.6989     0.0743           62.82            1.58  0.5289
+817.6s 863 lr_med3_g10                   6000  0.6874  0.6742  0.7007     0.0770           62.50            1.30  0.4740
+817.6s 864 lr_med5                       6000  0.6680  0.6544  0.6815     0.0617           61.23            1.57  0.4724
+817.6s 865 lr_med5_g07                   6000  0.6785  0.6651  0.6919     0.0760           62.80            1.67  0.4358
+817.6s 866 lr_med3_nlm6                  6000  0.7012  0.6881  0.7143     0.0850           64.35            2.38  0.5439
+817.6s 867 lr_med3_nlm12                 6000  0.6987  0.6856  0.7119     0.0757           64.37            1.54  0.4144
+817.6s 868 med3_g07_224                  6000  0.8325  0.8224  0.8426     0.1887           75.03            1.26  0.9507
+817.6s 869 med5_224                      6000  0.8224  0.8120  0.8328     0.1717           74.13            1.62  0.9318
+1113.3s 870 
+1113.3s 871 [frozen:casia] Comparaisons appariees (dAUC = A - B ; IC DeLong ; IC bootstrap par identite ; Holm par famille ; robust = Holm<0.05 ET IC par identite excluant 0) :
+1113.3s 872 family                         A                         B  severity  n_pairs  dAUC(A-B)   ci_lo   ci_hi     p_delong  cluster_ci_lo  cluster_ci_hi       p_holm  signif_holm05  cluster_excludes_0  robust  equiv_pm0.002
+1113.3s 873 den_vs_noisy            dncnn_denoised                     noisy       1.0     6000     0.0283  0.0188  0.0377 5.050000e-09         0.0180         0.0382 4.550000e-08           True                True    True          False
+1113.3s 874 den_vs_identity64            dncnn_denoised       identity64_denoised       1.0     6000     0.1188  0.1072  0.1304 0.000000e+00         0.1072         0.1319 0.000000e+00           True                True    True          False
+1113.3s 875 lowres_den_vs_noisy                  lr_dncnn                  lr_noisy       1.0     6000     0.1768  0.1617  0.1920 0.000000e+00         0.1605         0.1937 0.000000e+00           True                True    True          False
+1113.3s 876 den_vs_noisy         dncnn_id_denoised                     noisy       1.0     6000     0.0240  0.0147  0.0332 3.820000e-07         0.0137         0.0342 2.670000e-06           True                True    True          False
+1113.3s 877 den_vs_identity64         dncnn_id_denoised       identity64_denoised       1.0     6000     0.1145  0.1034  0.1256 0.000000e+00         0.1034         0.1266 0.000000e+00           True                True    True          False
+1113.3s 878 lowres_den_vs_noisy               lr_dncnn_id                  lr_noisy       1.0     6000     0.1833  0.1683  0.1983 0.000000e+00         0.1671         0.2003 0.000000e+00           True                True    True          False
+1113.3s 879 den_vs_noisy     dncnn_idctrl_denoised                     noisy       1.0     6000     0.0258  0.0164  0.0352 7.280000e-08         0.0152         0.0356 5.820000e-07           True                True    True          False
+1113.3s 880 den_vs_identity64     dncnn_idctrl_denoised       identity64_denoised       1.0     6000     0.1163  0.1049  0.1277 0.000000e+00         0.1050         0.1289 0.000000e+00           True                True    True          False
+1113.3s 881 lowres_den_vs_noisy           lr_dncnn_idctrl                  lr_noisy       1.0     6000     0.1797  0.1646  0.1948 0.000000e+00         0.1632         0.1966 0.000000e+00           True                True    True          False
+1113.3s 882 den_vs_noisy           nafnet_denoised                     noisy       1.0     6000     0.0044 -0.0052  0.0140 3.740000e-01        -0.0064         0.0146 1.000000e+00          False               False   False          False
+1113.3s 883 den_vs_identity64           nafnet_denoised       identity64_denoised       1.0     6000     0.0949  0.0840  0.1058 0.000000e+00         0.0837         0.1073 0.000000e+00           True                True    True          False
+1113.3s 884 lowres_den_vs_noisy                 lr_nafnet                  lr_noisy       1.0     6000     0.1668  0.1516  0.1821 0.000000e+00         0.1503         0.1838 0.000000e+00           True                True    True          False
+1113.3s 885 den_vs_noisy         proposed_denoised                     noisy       1.0     6000     0.0191  0.0095  0.0287 9.150000e-05         0.0086         0.0297 5.490000e-04           True                True    True          False
+1113.3s 886 den_vs_identity64         proposed_denoised       identity64_denoised       1.0     6000     0.1097  0.0980  0.1213 0.000000e+00         0.0983         0.1231 0.000000e+00           True                True    True          False
+1113.3s 887 lowres_den_vs_noisy               lr_proposed                  lr_noisy       1.0     6000     0.1681  0.1530  0.1833 0.000000e+00         0.1516         0.1850 0.000000e+00           True                True    True          False
+1113.3s 888 den_vs_noisy     restormer_id_denoised                     noisy       1.0     6000    -0.0011 -0.0105  0.0083 8.250000e-01        -0.0111         0.0091 1.000000e+00          False               False   False          False
+1113.3s 889 den_vs_identity64     restormer_id_denoised       identity64_denoised       1.0     6000     0.0895  0.0794  0.0996 0.000000e+00         0.0786         0.1009 0.000000e+00           True                True    True          False
+1113.3s 890 lowres_den_vs_noisy           lr_restormer_id                  lr_noisy       1.0     6000     0.1760  0.1609  0.1911 0.000000e+00         0.1593         0.1928 0.000000e+00           True                True    True          False
+1113.3s 891 den_vs_noisy restormer_idctrl_denoised                     noisy       1.0     6000    -0.0033 -0.0127  0.0062 5.000000e-01        -0.0136         0.0069 1.000000e+00          False               False   False          False
+1113.3s 892 den_vs_identity64 restormer_idctrl_denoised       identity64_denoised       1.0     6000     0.0873  0.0772  0.0974 0.000000e+00         0.0767         0.0989 0.000000e+00           True                True    True          False
+1113.3s 893 lowres_den_vs_noisy       lr_restormer_idctrl                  lr_noisy       1.0     6000     0.1730  0.1578  0.1882 0.000000e+00         0.1568         0.1902 0.000000e+00           True                True    True          False
+1113.3s 894 den_vs_noisy          v3_ctrl_denoised                     noisy       1.0     6000    -0.0152 -0.0249 -0.0054 2.240000e-03        -0.0260        -0.0046 1.120000e-02           True                True    True          False
+1113.3s 895 den_vs_identity64          v3_ctrl_denoised       identity64_denoised       1.0     6000     0.0754  0.0655  0.0852 0.000000e+00         0.0654         0.0864 0.000000e+00           True                True    True          False
+1113.3s 896 lowres_den_vs_noisy                lr_v3_ctrl                  lr_noisy       1.0     6000     0.1770  0.1619  0.1922 0.000000e+00         0.1608         0.1939 0.000000e+00           True                True    True          False
+1113.3s 897 den_vs_noisy            v3_id_denoised                     noisy       1.0     6000    -0.0088 -0.0184  0.0008 7.130000e-02        -0.0197         0.0022 2.850000e-01          False               False   False          False
+1113.3s 898 den_vs_identity64            v3_id_denoised       identity64_denoised       1.0     6000     0.0817  0.0717  0.0917 0.000000e+00         0.0716         0.0929 0.000000e+00           True                True    True          False
+1113.3s 899 lowres_den_vs_noisy                  lr_v3_id                  lr_noisy       1.0     6000     0.1799  0.1649  0.1949 0.000000e+00         0.1639         0.1967 0.000000e+00           True                True    True          False
+1113.3s 900 controls       identity64_denoised                     noisy       1.0     6000    -0.0905 -0.1008 -0.0803 0.000000e+00        -0.1019        -0.0803 0.000000e+00           True                True    True          False
+1113.3s 901 controls                   clean64                     clean       1.0     6000    -0.0237 -0.0281 -0.0193 0.000000e+00        -0.0282        -0.0193 0.000000e+00           True                True    True          False
+1113.3s 902 controls       identity64_denoised                   clean64       1.0     6000    -0.1479 -0.1597 -0.1361 0.000000e+00        -0.1617        -0.1358 0.000000e+00           True                True    True          False
+1113.3s 903 controls                     noisy                     clean       1.0     6000    -0.0811 -0.0897 -0.0725 0.000000e+00        -0.0903        -0.0719 0.000000e+00           True                True    True          False
+1113.3s 904 controls                  lr_noisy                  lr_clean       1.0     6000    -0.1985 -0.2134 -0.1837 0.000000e+00        -0.2149        -0.1814 0.000000e+00           True                True    True          False
+1113.3s 905 controls                  lr_clean                   clean64       1.0     6000    -0.0151 -0.0187 -0.0115 0.000000e+00        -0.0191        -0.0113 0.000000e+00           True                True    True          False
+1113.3s 906 idloss            v3_id_denoised          v3_ctrl_denoised       0.5     6000     0.0054  0.0036  0.0072 2.670000e-09         0.0036         0.0072 2.400000e-08           True                True    True          False
+1113.3s 907 lowres_idloss                  lr_v3_id                lr_v3_ctrl       0.5     6000     0.0052  0.0032  0.0071 1.450000e-07         0.0030         0.0072 1.450000e-06           True                True    True          False
+1113.3s 908 idloss            v3_id_denoised          v3_ctrl_denoised       1.0     6000     0.0063  0.0043  0.0084 9.220000e-10         0.0042         0.0083 9.220000e-09           True                True    True          False
+1113.3s 909 lowres_idloss                  lr_v3_id                lr_v3_ctrl       1.0     6000     0.0029  0.0010  0.0048 2.730000e-03         0.0009         0.0048 1.640000e-02           True                True    True          False
+1113.3s 910 idloss            v3_id_denoised          v3_ctrl_denoised       1.5     6000     0.0114  0.0087  0.0142 2.220000e-16         0.0082         0.0143 2.660000e-15           True                True    True          False
+1113.3s 911 lowres_idloss                  lr_v3_id                lr_v3_ctrl       1.5     6000    -0.0028 -0.0049 -0.0007 9.440000e-03        -0.0050        -0.0006 3.780000e-02           True                True    True          False
+1113.3s 912 idloss            v3_id_denoised          v3_ctrl_denoised       2.0     6000     0.0080  0.0049  0.0111 5.440000e-07         0.0046         0.0112 4.360000e-06           True                True    True          False
+1113.3s 913 lowres_idloss                  lr_v3_id                lr_v3_ctrl       2.0     6000     0.0029 -0.0001  0.0059 5.610000e-02        -0.0004         0.0061 1.680000e-01          False               False   False          False
+1113.3s 914 idloss         dncnn_id_denoised     dncnn_idctrl_denoised       0.5     6000     0.0016  0.0002  0.0029 2.300000e-02         0.0001         0.0030 8.170000e-02          False                True   False          False
+1113.3s 915 lowres_idloss               lr_dncnn_id           lr_dncnn_idctrl       0.5     6000     0.0043  0.0028  0.0059 3.960000e-08         0.0027         0.0059 4.360000e-07           True                True    True          False
+1113.3s 916 idloss         dncnn_id_denoised     dncnn_idctrl_denoised       1.0     6000    -0.0018 -0.0034 -0.0002 2.500000e-02        -0.0036        -0.0001 8.170000e-02          False                True   False          False
+1113.3s 917 lowres_idloss               lr_dncnn_id           lr_dncnn_idctrl       1.0     6000     0.0036  0.0020  0.0053 1.480000e-05         0.0019         0.0053 1.330000e-04           True                True    True          False
+1113.3s 918 idloss         dncnn_id_denoised     dncnn_idctrl_denoised       1.5     6000    -0.0066 -0.0087 -0.0046 9.340000e-11        -0.0088        -0.0045 1.030000e-09           True                True    True          False
+1113.3s 919 lowres_idloss               lr_dncnn_id           lr_dncnn_idctrl       1.5     6000    -0.0047 -0.0069 -0.0026 1.560000e-05        -0.0070        -0.0025 1.330000e-04           True                True    True          False
+1113.3s 920 idloss         dncnn_id_denoised     dncnn_idctrl_denoised       2.0     6000    -0.0014 -0.0033  0.0005 1.490000e-01        -0.0033         0.0006 1.490000e-01          False               False   False          False
+1113.3s 921 lowres_idloss               lr_dncnn_id           lr_dncnn_idctrl       2.0     6000    -0.0004 -0.0027  0.0018 7.140000e-01        -0.0028         0.0018 7.140000e-01          False               False   False          False
+1113.3s 922 idloss     restormer_id_denoised restormer_idctrl_denoised       0.5     6000     0.0020  0.0004  0.0037 1.630000e-02         0.0003         0.0038 8.170000e-02          False                True   False          False
+1113.3s 923 lowres_idloss           lr_restormer_id       lr_restormer_idctrl       0.5     6000     0.0057  0.0039  0.0075 1.080000e-09         0.0038         0.0077 1.300000e-08           True                True    True          False
+1113.3s 924 idloss     restormer_id_denoised restormer_idctrl_denoised       1.0     6000     0.0022  0.0004  0.0041 1.970000e-02         0.0002         0.0043 8.170000e-02          False                True   False          False
+1113.3s 925 lowres_idloss           lr_restormer_id       lr_restormer_idctrl       1.0     6000     0.0030  0.0011  0.0049 1.640000e-03         0.0010         0.0051 1.150000e-02           True                True    True          False
+1113.3s 926 idloss     restormer_id_denoised restormer_idctrl_denoised       1.5     6000     0.0045  0.0022  0.0068 1.070000e-04         0.0020         0.0069 7.500000e-04           True                True    True          False
+1113.3s 927 lowres_idloss           lr_restormer_id       lr_restormer_idctrl       1.5     6000     0.0011 -0.0010  0.0032 3.140000e-01        -0.0011         0.0036 6.270000e-01          False               False   False          False
+1113.3s 928 idloss     restormer_id_denoised restormer_idctrl_denoised       2.0     6000     0.0036  0.0011  0.0062 4.860000e-03         0.0009         0.0064 2.920000e-02           True                True    True          False
+1113.3s 929 lowres_idloss           lr_restormer_id       lr_restormer_idctrl       2.0     6000     0.0038  0.0012  0.0065 4.880000e-03         0.0010         0.0067 2.440000e-02           True                True    True          False
+1113.3s 930 idloss_vs_base         dncnn_id_denoised            dncnn_denoised       0.5     6000     0.0021  0.0002  0.0040 2.920000e-02         0.0000         0.0041 2.920000e-02           True               False   False          False
+1113.3s 931 idloss_vs_base         dncnn_id_denoised            dncnn_denoised       1.0     6000    -0.0043 -0.0069 -0.0017 1.110000e-03        -0.0072        -0.0015 2.220000e-03           True                True    True          False
+1113.3s 932 idloss_vs_base         dncnn_id_denoised            dncnn_denoised       1.5     6000    -0.0168 -0.0207 -0.0129 0.000000e+00        -0.0211        -0.0125 0.000000e+00           True                True    True          False
+1113.3s 933 idloss_vs_base         dncnn_id_denoised            dncnn_denoised       2.0     6000    -0.0105 -0.0145 -0.0064 3.850000e-07        -0.0146        -0.0061 1.160000e-06           True                True    True          False
+1113.3s 934 classical_lowres                lr_median3                  lr_noisy       1.0     6000     0.0640  0.0487  0.0793 2.220000e-16         0.0465         0.0803 2.220000e-16           True                True    True          False
+1113.3s 935 classical224                  med3_224                     noisy       1.0     6000     0.0619  0.0542  0.0696 0.000000e+00         0.0540         0.0702 0.000000e+00           True                True    True          False
+1113.3s 936 dl_vs_classical_lowres                  lr_dncnn                lr_median3       1.0     6000     0.1129  0.1020  0.1238 0.000000e+00         0.1017         0.1250 0.000000e+00           True                True    True          False
+1113.3s 937 dl_vs_classical224            dncnn_denoised                  med3_224       1.0     6000    -0.0336 -0.0404 -0.0269 0.000000e+00        -0.0408        -0.0267 0.000000e+00           True                True    True          False
+1113.3s 938 dl_vs_classical_lowres               lr_dncnn_id                lr_median3       1.0     6000     0.1194  0.1086  0.1302 0.000000e+00         0.1081         0.1311 0.000000e+00           True                True    True          False
+1113.3s 939 dl_vs_classical224         dncnn_id_denoised                  med3_224       1.0     6000    -0.0379 -0.0448 -0.0310 0.000000e+00        -0.0453        -0.0309 0.000000e+00           True                True    True          False
+1113.3s 940 dl_vs_classical_lowres           lr_restormer_id                lr_median3       1.0     6000     0.1120  0.1015  0.1226 0.000000e+00         0.1011         0.1233 0.000000e+00           True                True    True          False
+1113.3s 941 dl_vs_classical224     restormer_id_denoised                  med3_224       1.0     6000    -0.0630 -0.0712 -0.0547 0.000000e+00        -0.0721        -0.0547 0.000000e+00           True                True    True          False
+1113.3s 942 dl_vs_classical_lowres                  lr_v3_id                lr_median3       1.0     6000     0.1160  0.1053  0.1267 0.000000e+00         0.1048         0.1278 0.000000e+00           True                True    True          False
+1113.3s 943 dl_vs_classical224            v3_id_denoised                  med3_224       1.0     6000    -0.0707 -0.0795 -0.0619 0.000000e+00        -0.0802        -0.0620 0.000000e+00           True                True    True          False
+1113.3s 944 dl_vs_classical_lowres                 lr_nafnet                lr_median3       1.0     6000     0.1029  0.0924  0.1134 0.000000e+00         0.0919         0.1145 0.000000e+00           True                True    True          False
+1113.3s 945 dl_vs_classical224           nafnet_denoised                  med3_224       1.0     6000    -0.0575 -0.0656 -0.0495 0.000000e+00        -0.0665        -0.0496 0.000000e+00           True                True    True          False
+1113.3s 946 dl_vs_classical_lowres               lr_proposed                lr_median3       1.0     6000     0.1042  0.0935  0.1149 0.000000e+00         0.0929         0.1159 0.000000e+00           True                True    True          False
+1113.3s 947 dl_vs_classical224         proposed_denoised                  med3_224       1.0     6000    -0.0428 -0.0502 -0.0354 0.000000e+00        -0.0504        -0.0352 0.000000e+00           True                True    True          False
+1113.3s 948 classical_grid_lowres               lr_med3_g07                lr_median3       1.0     6000     0.0046 -0.0020  0.0113 1.690000e-01        -0.0025         0.0124 5.070000e-01          False               False   False          False
+1113.3s 949 classical_grid_lowres               lr_med3_g07                  lr_noisy       1.0     6000     0.0686  0.0528  0.0844 0.000000e+00         0.0509         0.0865 0.000000e+00           True                True    True          False
+1113.3s 950 dl_vs_classical_grid_lowres                  lr_dncnn               lr_med3_g07       1.0     6000     0.1082  0.0968  0.1197 0.000000e+00         0.0961         0.1212 0.000000e+00           True                True    True          False
+1113.3s 951 dl_vs_classical_grid_lowres               lr_dncnn_id               lr_med3_g07       1.0     6000     0.1147  0.1033  0.1261 0.000000e+00         0.1025         0.1272 0.000000e+00           True                True    True          False
+1113.3s 952 dl_vs_classical_grid_lowres           lr_restormer_id               lr_med3_g07       1.0     6000     0.1074  0.0962  0.1186 0.000000e+00         0.0955         0.1200 0.000000e+00           True                True    True          False
+1113.3s 953 dl_vs_classical_grid_lowres                  lr_v3_id               lr_med3_g07       1.0     6000     0.1113  0.1000  0.1227 0.000000e+00         0.0993         0.1234 0.000000e+00           True                True    True          False
+1113.3s 954 dl_vs_classical_grid_lowres               lr_proposed               lr_med3_g07       1.0     6000     0.0995  0.0881  0.1110 0.000000e+00         0.0867         0.1124 0.000000e+00           True                True    True          False
+1113.3s 955 classical_grid_lowres               lr_med3_g10                lr_median3       1.0     6000     0.0065 -0.0036  0.0167 2.080000e-01        -0.0042         0.0180 5.070000e-01          False               False   False          False
+1113.3s 956 classical_grid_lowres               lr_med3_g10                  lr_noisy       1.0     6000     0.0705  0.0544  0.0866 0.000000e+00         0.0513         0.0906 0.000000e+00           True                True    True          False
+1113.3s 957 dl_vs_classical_grid_lowres                  lr_dncnn               lr_med3_g10       1.0     6000     0.1064  0.0940  0.1187 0.000000e+00         0.0932         0.1198 0.000000e+00           True                True    True          False
+1113.3s 958 dl_vs_classical_grid_lowres               lr_dncnn_id               lr_med3_g10       1.0     6000     0.1128  0.1005  0.1252 0.000000e+00         0.0999         0.1262 0.000000e+00           True                True    True          False
+1113.3s 959 dl_vs_classical_grid_lowres           lr_restormer_id               lr_med3_g10       1.0     6000     0.1055  0.0933  0.1177 0.000000e+00         0.0923         0.1193 0.000000e+00           True                True    True          False
+1113.3s 960 dl_vs_classical_grid_lowres                  lr_v3_id               lr_med3_g10       1.0     6000     0.1094  0.0971  0.1218 0.000000e+00         0.0965         0.1225 0.000000e+00           True                True    True          False
+1113.3s 961 dl_vs_classical_grid_lowres               lr_proposed               lr_med3_g10       1.0     6000     0.0977  0.0851  0.1102 0.000000e+00         0.0837         0.1111 0.000000e+00           True                True    True          False
+1113.3s 962 classical_grid_lowres                   lr_med5                lr_median3       1.0     6000    -0.0129 -0.0245 -0.0014 2.860000e-02        -0.0253        -0.0008 1.150000e-01          False                True   False          False
+1113.3s 963 classical_grid_lowres                   lr_med5                  lr_noisy       1.0     6000     0.0510  0.0346  0.0674 1.020000e-09         0.0331         0.0700 7.130000e-09           True                True    True          False
+1113.3s 964 dl_vs_classical_grid_lowres                  lr_dncnn                   lr_med5       1.0     6000     0.1258  0.1127  0.1390 0.000000e+00         0.1110         0.1395 0.000000e+00           True                True    True          False
+1113.3s 965 dl_vs_classical_grid_lowres               lr_dncnn_id                   lr_med5       1.0     6000     0.1323  0.1192  0.1454 0.000000e+00         0.1178         0.1462 0.000000e+00           True                True    True          False
+1113.3s 966 dl_vs_classical_grid_lowres           lr_restormer_id                   lr_med5       1.0     6000     0.1250  0.1119  0.1381 0.000000e+00         0.1102         0.1391 0.000000e+00           True                True    True          False
+1113.3s 967 dl_vs_classical_grid_lowres                  lr_v3_id                   lr_med5       1.0     6000     0.1289  0.1158  0.1420 0.000000e+00         0.1141         0.1430 0.000000e+00           True                True    True          False
+1113.3s 968 dl_vs_classical_grid_lowres               lr_proposed                   lr_med5       1.0     6000     0.1171  0.1039  0.1304 0.000000e+00         0.1026         0.1312 0.000000e+00           True                True    True          False
+1113.3s 969 classical_grid_lowres               lr_med5_g07                lr_median3       1.0     6000    -0.0024 -0.0153  0.0104 7.120000e-01        -0.0162         0.0117 7.120000e-01          False               False   False          False
+1113.3s 970 classical_grid_lowres               lr_med5_g07                  lr_noisy       1.0     6000     0.0615  0.0448  0.0782 5.260000e-13         0.0437         0.0811 4.210000e-12           True                True    True          False
+1113.3s 971 dl_vs_classical_grid_lowres                  lr_dncnn               lr_med5_g07       1.0     6000     0.1153  0.1019  0.1288 0.000000e+00         0.1006         0.1291 0.000000e+00           True                True    True          False
+1113.3s 972 dl_vs_classical_grid_lowres               lr_dncnn_id               lr_med5_g07       1.0     6000     0.1218  0.1084  0.1352 0.000000e+00         0.1070         0.1357 0.000000e+00           True                True    True          False
+1113.3s 973 dl_vs_classical_grid_lowres           lr_restormer_id               lr_med5_g07       1.0     6000     0.1145  0.1010  0.1279 0.000000e+00         0.0996         0.1286 0.000000e+00           True                True    True          False
+1113.3s 974 dl_vs_classical_grid_lowres                  lr_v3_id               lr_med5_g07       1.0     6000     0.1184  0.1049  0.1319 0.000000e+00         0.1036         0.1319 0.000000e+00           True                True    True          False
+1113.3s 975 dl_vs_classical_grid_lowres               lr_proposed               lr_med5_g07       1.0     6000     0.1066  0.0929  0.1203 0.000000e+00         0.0918         0.1212 0.000000e+00           True                True    True          False
+1113.3s 976 classical_grid_lowres              lr_med3_nlm6                lr_median3       1.0     6000     0.0203  0.0099  0.0307 1.270000e-04         0.0089         0.0309 7.640000e-04           True                True    True          False
+1113.3s 977 classical_grid_lowres              lr_med3_nlm6                  lr_noisy       1.0     6000     0.0842  0.0680  0.1004 0.000000e+00         0.0658         0.1026 0.000000e+00           True                True    True          False
+1113.3s 978 dl_vs_classical_grid_lowres                  lr_dncnn              lr_med3_nlm6       1.0     6000     0.0926  0.0810  0.1042 0.000000e+00         0.0793         0.1055 0.000000e+00           True                True    True          False
+1113.3s 979 dl_vs_classical_grid_lowres               lr_dncnn_id              lr_med3_nlm6       1.0     6000     0.0991  0.0875  0.1107 0.000000e+00         0.0858         0.1118 0.000000e+00           True                True    True          False
+1113.3s 980 dl_vs_classical_grid_lowres           lr_restormer_id              lr_med3_nlm6       1.0     6000     0.0917  0.0802  0.1033 0.000000e+00         0.0788         0.1043 0.000000e+00           True                True    True          False
+1113.3s 981 dl_vs_classical_grid_lowres                  lr_v3_id              lr_med3_nlm6       1.0     6000     0.0957  0.0841  0.1073 0.000000e+00         0.0826         0.1079 0.000000e+00           True                True    True          False
+1113.3s 982 dl_vs_classical_grid_lowres               lr_proposed              lr_med3_nlm6       1.0     6000     0.0839  0.0721  0.0957 0.000000e+00         0.0710         0.0966 0.000000e+00           True                True    True          False
+1113.3s 983 classical_grid_lowres             lr_med3_nlm12                lr_median3       1.0     6000     0.0178  0.0037  0.0320 1.340000e-02         0.0021         0.0327 6.710000e-02          False                True   False          False
+1113.3s 984 classical_grid_lowres             lr_med3_nlm12                  lr_noisy       1.0     6000     0.0818  0.0651  0.0985 0.000000e+00         0.0615         0.1011 0.000000e+00           True                True    True          False
+1113.3s 985 dl_vs_classical_grid_lowres                  lr_dncnn             lr_med3_nlm12       1.0     6000     0.0951  0.0814  0.1087 0.000000e+00         0.0805         0.1109 0.000000e+00           True                True    True          False
+1113.3s 986 dl_vs_classical_grid_lowres               lr_dncnn_id             lr_med3_nlm12       1.0     6000     0.1015  0.0879  0.1152 0.000000e+00         0.0872         0.1173 0.000000e+00           True                True    True          False
+1113.3s 987 dl_vs_classical_grid_lowres           lr_restormer_id             lr_med3_nlm12       1.0     6000     0.0942  0.0805  0.1079 0.000000e+00         0.0796         0.1104 0.000000e+00           True                True    True          False
+1113.3s 988 dl_vs_classical_grid_lowres                  lr_v3_id             lr_med3_nlm12       1.0     6000     0.0981  0.0844  0.1119 0.000000e+00         0.0837         0.1138 0.000000e+00           True                True    True          False
+1113.3s 989 dl_vs_classical_grid_lowres               lr_proposed             lr_med3_nlm12       1.0     6000     0.0864  0.0724  0.1003 0.000000e+00         0.0709         0.1021 0.000000e+00           True                True    True          False
+1113.3s 990 classical_grid_224              med3_g07_224                  med3_224       1.0     6000    -0.0026 -0.0038 -0.0015 8.090000e-06        -0.0039        -0.0014 8.090000e-06           True                True    True          False
+1113.3s 991 classical_grid_224              med3_g07_224                     noisy       1.0     6000     0.0593  0.0514  0.0671 0.000000e+00         0.0513         0.0678 0.000000e+00           True                True    True          False
+1113.3s 992 dl_vs_classical_grid_224            dncnn_denoised              med3_g07_224       1.0     6000    -0.0310 -0.0375 -0.0246 0.000000e+00        -0.0379        -0.0244 0.000000e+00           True                True    True          False
+1113.3s 993 dl_vs_classical_grid_224         dncnn_id_denoised              med3_g07_224       1.0     6000    -0.0353 -0.0419 -0.0287 0.000000e+00        -0.0425        -0.0286 0.000000e+00           True                True    True          False
+1113.3s 994 dl_vs_classical_grid_224     restormer_id_denoised              med3_g07_224       1.0     6000    -0.0603 -0.0684 -0.0523 0.000000e+00        -0.0692        -0.0522 0.000000e+00           True                True    True          False
+1113.3s 995 dl_vs_classical_grid_224         proposed_denoised              med3_g07_224       1.0     6000    -0.0401 -0.0473 -0.0330 0.000000e+00        -0.0475        -0.0331 0.000000e+00           True                True    True          False
+1113.3s 996 classical_grid_224                  med5_224                  med3_224       1.0     6000    -0.0127 -0.0157 -0.0098 0.000000e+00        -0.0157        -0.0096 0.000000e+00           True                True    True          False
+1113.3s 997 classical_grid_224                  med5_224                     noisy       1.0     6000     0.0492  0.0409  0.0574 0.000000e+00         0.0411         0.0578 0.000000e+00           True                True    True          False
+1113.3s 998 dl_vs_classical_grid_224            dncnn_denoised                  med5_224       1.0     6000    -0.0209 -0.0272 -0.0146 6.340000e-11        -0.0274        -0.0143 6.340000e-11           True                True    True          False
+1113.3s 999 dl_vs_classical_grid_224         dncnn_id_denoised                  med5_224       1.0     6000    -0.0252 -0.0317 -0.0187 2.950000e-14        -0.0322        -0.0181 5.910000e-14           True                True    True          False
+1113.3s 1000 dl_vs_classical_grid_224     restormer_id_denoised                  med5_224       1.0     6000    -0.0502 -0.0582 -0.0423 0.000000e+00        -0.0591        -0.0418 0.000000e+00           True                True    True          False
+1113.3s 1001 dl_vs_classical_grid_224         proposed_denoised                  med5_224       1.0     6000    -0.0300 -0.0369 -0.0231 0.000000e+00        -0.0370        -0.0229 0.000000e+00           True                True    True          False
+1113.3s 1002 aa_sensitivity              identity64aa                     noisy       1.0     6000     0.0039 -0.0043  0.0120 3.530000e-01        -0.0049         0.0129 7.060000e-01          False               False   False          False
+1113.3s 1003 aa_sensitivity              identity64aa       identity64_denoised       1.0     6000     0.0944  0.0835  0.1052 0.000000e+00         0.0832         0.1064 0.000000e+00           True                True    True          False
+1113.3s 1004 aa_sensitivity                  aa_dncnn                     noisy       1.0     6000     0.0183  0.0084  0.0283 3.040000e-04         0.0078         0.0297 3.950000e-03           True                True    True          False
+1113.3s 1005 aa_sensitivity                  aa_dncnn              identity64aa       1.0     6000     0.0145  0.0074  0.0216 6.530000e-05         0.0071         0.0218 1.040000e-03           True                True    True          False
+1113.3s 1006 aa_sensitivity                  aa_dncnn            dncnn_denoised       1.0     6000    -0.0099 -0.0173 -0.0025 8.460000e-03        -0.0174        -0.0015 6.770000e-02          False                True   False          False
+1113.3s 1007 aa_sensitivity               aa_dncnn_id                     noisy       1.0     6000     0.0228  0.0132  0.0325 3.340000e-06         0.0129         0.0334 6.680000e-05           True                True    True          False
+1113.3s 1008 aa_sensitivity               aa_dncnn_id              identity64aa       1.0     6000     0.0190  0.0125  0.0255 9.310000e-09         0.0125         0.0262 2.350000e-07           True                True    True          False
+1113.3s 1009 aa_sensitivity               aa_dncnn_id         dncnn_id_denoised       1.0     6000    -0.0011 -0.0086  0.0063 7.690000e-01        -0.0092         0.0071 7.690000e-01          False               False   False          False
+1113.3s 1010 aa_sensitivity           aa_dncnn_idctrl                     noisy       1.0     6000     0.0204  0.0105  0.0302 4.920000e-05         0.0100         0.0317 8.360000e-04           True                True    True          False
+1113.3s 1011 aa_sensitivity           aa_dncnn_idctrl              identity64aa       1.0     6000     0.0165  0.0096  0.0235 2.910000e-06         0.0092         0.0240 6.380000e-05           True                True    True          False
+1113.3s 1012 aa_sensitivity           aa_dncnn_idctrl     dncnn_idctrl_denoised       1.0     6000    -0.0054 -0.0129  0.0021 1.590000e-01        -0.0134         0.0030 6.370000e-01          False               False   False          False
+1113.3s 1013 aa_sensitivity           aa_restormer_id                     noisy       1.0     6000     0.0193  0.0095  0.0291 1.070000e-04         0.0086         0.0300 1.600000e-03           True                True    True          False
+1113.3s 1014 aa_sensitivity           aa_restormer_id              identity64aa       1.0     6000     0.0154  0.0090  0.0219 2.780000e-06         0.0086         0.0225 6.380000e-05           True                True    True          False
+1113.3s 1015 aa_sensitivity           aa_restormer_id     restormer_id_denoised       1.0     6000     0.0204  0.0118  0.0289 2.810000e-06         0.0115         0.0293 6.380000e-05           True                True    True          False
+1113.3s 1016 aa_sensitivity       aa_restormer_idctrl                     noisy       1.0     6000     0.0162  0.0062  0.0262 1.530000e-03         0.0051         0.0274 1.680000e-02           True                True    True          False
+1113.3s 1017 aa_sensitivity       aa_restormer_idctrl              identity64aa       1.0     6000     0.0124  0.0053  0.0194 6.000000e-04         0.0050         0.0202 7.190000e-03           True                True    True          False
+1113.3s 1018 aa_sensitivity       aa_restormer_idctrl restormer_idctrl_denoised       1.0     6000     0.0195  0.0104  0.0285 2.420000e-05         0.0099         0.0294 4.350000e-04           True                True    True          False
+1113.3s 1019 aa_sensitivity                  aa_v3_id                     noisy       1.0     6000     0.0182  0.0084  0.0280 2.790000e-04         0.0079         0.0290 3.900000e-03           True                True    True          False
+1113.3s 1020 aa_sensitivity                  aa_v3_id              identity64aa       1.0     6000     0.0143  0.0078  0.0208 1.810000e-05         0.0073         0.0211 3.430000e-04           True                True    True          False
+1113.3s 1021 aa_sensitivity                  aa_v3_id            v3_id_denoised       1.0     6000     0.0270  0.0178  0.0362 9.050000e-09         0.0176         0.0373 2.350000e-07           True                True    True          False
+1113.3s 1022 aa_sensitivity                aa_v3_ctrl                     noisy       1.0     6000     0.0147  0.0046  0.0249 4.260000e-03         0.0040         0.0261 3.830000e-02           True                True    True          False
+1113.3s 1023 aa_sensitivity                aa_v3_ctrl              identity64aa       1.0     6000     0.0109  0.0037  0.0181 2.840000e-03         0.0032         0.0183 2.840000e-02           True                True    True          False
+1113.3s 1024 aa_sensitivity                aa_v3_ctrl          v3_ctrl_denoised       1.0     6000     0.0299  0.0200  0.0398 2.830000e-09         0.0195         0.0410 7.640000e-08           True                True    True          False
+1113.3s 1025 aa_sensitivity                 aa_nafnet                     noisy       1.0     6000     0.0115  0.0013  0.0216 2.660000e-02         0.0002         0.0226 1.860000e-01          False                True   False          False
+1113.3s 1026 aa_sensitivity                 aa_nafnet              identity64aa       1.0     6000     0.0076  0.0004  0.0148 3.890000e-02        -0.0001         0.0152 2.340000e-01          False               False   False          False
+1113.3s 1027 aa_sensitivity                 aa_nafnet           nafnet_denoised       1.0     6000     0.0071 -0.0015  0.0157 1.060000e-01        -0.0024         0.0163 5.320000e-01          False               False   False          False
+1113.3s 1028 aa_sensitivity               aa_proposed                     noisy       1.0     6000     0.0232  0.0137  0.0327 1.630000e-06         0.0133         0.0335 3.910000e-05           True                True    True          False
+1113.3s 1029 aa_sensitivity               aa_proposed              identity64aa       1.0     6000     0.0194  0.0131  0.0257 1.530000e-09         0.0127         0.0259 4.290000e-08           True                True    True          False
+1113.3s 1030 aa_sensitivity               aa_proposed         proposed_denoised       1.0     6000     0.0041 -0.0017  0.0100 1.690000e-01        -0.0018         0.0100 6.370000e-01          False               False   False          False
+1113.3s 1031 gan_vs_others         proposed_denoised            dncnn_denoised       1.0     6000    -0.0091 -0.0143 -0.0040 4.960000e-04        -0.0143        -0.0038 4.960000e-04           True                True    True          False
+1113.3s 1032 gan_vs_others_lowres               lr_proposed                  lr_dncnn       1.0     6000    -0.0087 -0.0136 -0.0038 4.710000e-04        -0.0138        -0.0035 9.430000e-04           True                True    True          False
+1113.3s 1033 gan_vs_others         proposed_denoised           nafnet_denoised       1.0     6000     0.0148  0.0087  0.0208 1.580000e-06         0.0085         0.0213 3.150000e-06           True                True    True          False
+1113.3s 1034 gan_vs_others_lowres               lr_proposed                 lr_nafnet       1.0     6000     0.0013 -0.0034  0.0061 5.900000e-01        -0.0036         0.0064 5.900000e-01          False               False   False          False
+1113.3s 1035 gan_vs_others         proposed_denoised          v3_ctrl_denoised       1.0     6000     0.0343  0.0267  0.0419 0.000000e+00         0.0267         0.0419 0.000000e+00           True                True    True          False
+1113.3s 1036 gan_vs_others_lowres               lr_proposed                lr_v3_ctrl       1.0     6000    -0.0089 -0.0135 -0.0043 1.650000e-04        -0.0136        -0.0040 4.960000e-04           True                True    True          False
+1113.5s 1037 
+1113.5s 1038 [frozen:casia] Decomposition (sev 1) : recovery224 = (AUC_den - AUC_identity64)/(AUC_clean64 - AUC_identity64) ; recovery_lowres = (AUC_lr_den - AUC_lr_noisy)/(AUC_lr_clean - AUC_lr_noisy) :
+1113.5s 1039 denoiser  AUC_clean64  AUC_identity64  AUC_noisy  AUC_den224  AUC_lr_clean  AUC_lr_noisy  AUC_lr_den  recovery224  recovery_lowres
+1113.5s 1040 dncnn       0.8306          0.6827     0.7732      0.8015        0.8155         0.617      0.7938       0.8032           0.8907
+1113.5s 1041 dncnn_id       0.8306          0.6827     0.7732      0.7972        0.8155         0.617      0.8003       0.7741           0.9233
+1113.5s 1042 dncnn_idctrl       0.8306          0.6827     0.7732      0.7990        0.8155         0.617      0.7966       0.7865           0.9050
+1113.5s 1043 nafnet       0.8306          0.6827     0.7732      0.7776        0.8155         0.617      0.7838       0.6416           0.8403
+1113.5s 1044 proposed       0.8306          0.6827     0.7732      0.7924        0.8155         0.617      0.7851       0.7414           0.8468
+1113.5s 1045 restormer_id       0.8306          0.6827     0.7732      0.7722        0.8155         0.617      0.7930       0.6049           0.8864
+1113.5s 1046 restormer_idctrl       0.8306          0.6827     0.7732      0.7700        0.8155         0.617      0.7899       0.5900           0.8712
+1113.5s 1047 v3_ctrl       0.8306          0.6827     0.7732      0.7581        0.8155         0.617      0.7940       0.5095           0.8916
+1113.5s 1048 v3_id       0.8306          0.6827     0.7732      0.7644        0.8155         0.617      0.7969       0.5523           0.9062
+1133.5s 1049 
+1133.5s 1050 [frozen:casia] Similarite d'identite (cos entre image traitee et MEME image propre), differences appariees (identite-loss seulement) :
+1133.5s 1051 family                     A                         B  severity  d_idCos(A-B)   ci_lo   ci_hi      p  p_holm
+1133.5s 1052 idloss        v3_id_denoised          v3_ctrl_denoised       0.5        0.0009  0.0006  0.0012 0.0005   0.006
+1133.5s 1053 lowres_idloss              lr_v3_id                lr_v3_ctrl       0.5        0.0227  0.0222  0.0232 0.0005   0.006
+1133.5s 1054 idloss        v3_id_denoised          v3_ctrl_denoised       1.0        0.0020  0.0016  0.0024 0.0005   0.006
+1133.5s 1055 lowres_idloss              lr_v3_id                lr_v3_ctrl       1.0        0.0055  0.0050  0.0059 0.0005   0.006
+1133.5s 1056 idloss        v3_id_denoised          v3_ctrl_denoised       1.5        0.0136  0.0132  0.0141 0.0005   0.006
+1133.5s 1057 lowres_idloss              lr_v3_id                lr_v3_ctrl       1.5       -0.0117 -0.0121 -0.0113 0.0005   0.006
+1133.5s 1058 idloss        v3_id_denoised          v3_ctrl_denoised       2.0        0.0168  0.0163  0.0172 0.0005   0.006
+1133.5s 1059 lowres_idloss              lr_v3_id                lr_v3_ctrl       2.0        0.0064  0.0059  0.0069 0.0005   0.006
+1133.5s 1060 idloss     dncnn_id_denoised     dncnn_idctrl_denoised       0.5        0.0077  0.0074  0.0080 0.0005   0.006
+1133.5s 1061 lowres_idloss           lr_dncnn_id           lr_dncnn_idctrl       0.5        0.0150  0.0146  0.0153 0.0005   0.006
+1133.5s 1062 idloss     dncnn_id_denoised     dncnn_idctrl_denoised       1.0       -0.0085 -0.0089 -0.0082 0.0005   0.006
+1133.5s 1063 lowres_idloss           lr_dncnn_id           lr_dncnn_idctrl       1.0        0.0070  0.0066  0.0074 0.0005   0.006
+1133.5s 1064 idloss     dncnn_id_denoised     dncnn_idctrl_denoised       1.5       -0.0198 -0.0202 -0.0194 0.0005   0.006
+1133.5s 1065 lowres_idloss           lr_dncnn_id           lr_dncnn_idctrl       1.5       -0.0190 -0.0194 -0.0185 0.0005   0.006
+1133.5s 1066 idloss     dncnn_id_denoised     dncnn_idctrl_denoised       2.0       -0.0158 -0.0161 -0.0155 0.0005   0.006
+1133.5s 1067 lowres_idloss           lr_dncnn_id           lr_dncnn_idctrl       2.0       -0.0155 -0.0158 -0.0151 0.0005   0.006
+1133.5s 1068 idloss restormer_id_denoised restormer_idctrl_denoised       0.5        0.0057  0.0053  0.0060 0.0005   0.006
+1133.5s 1069 lowres_idloss       lr_restormer_id       lr_restormer_idctrl       0.5        0.0194  0.0190  0.0199 0.0005   0.006
+1133.5s 1070 idloss restormer_id_denoised restormer_idctrl_denoised       1.0        0.0055  0.0051  0.0058 0.0005   0.006
+1133.5s 1071 lowres_idloss       lr_restormer_id       lr_restormer_idctrl       1.0        0.0028  0.0024  0.0032 0.0005   0.006
+1133.5s 1072 idloss restormer_id_denoised restormer_idctrl_denoised       1.5        0.0135  0.0131  0.0139 0.0005   0.006
+1133.5s 1073 lowres_idloss       lr_restormer_id       lr_restormer_idctrl       1.5       -0.0013 -0.0018 -0.0009 0.0005   0.006
+1133.5s 1074 idloss restormer_id_denoised restormer_idctrl_denoised       2.0        0.0117  0.0113  0.0120 0.0005   0.006
+1133.5s 1075 lowres_idloss       lr_restormer_id       lr_restormer_idctrl       2.0        0.0087  0.0083  0.0091 0.0005   0.006
+1134.4s 1076 
+1134.4s 1077 [frozen:casia] Termine (fichiers *_casia.csv / .npz / .png / .tex dans /kaggle/working/outputs).
+1135.4s 1078 [frozen] manifeste de reproductibilite : /kaggle/working/outputs/reproducibility_manifest_v12.json (21 checkpoints hashes)
+1135.5s 1079 [v18] datasets attaches :
+1135.5s 1080 * /kaggle/input/datasets
+1135.5s 1081 /datasets -> ['hearfool', 'jessicali9530', 'sopdeffo', 'vincent019652']
+1135.5s 1082 /datasets/jessicali9530 -> ['celeba-dataset', 'lfw-dataset']
+1135.5s 1083 /datasets/sopdeffo -> ['checkpoints-fusota', 'face-verification-bins']
+1135.5s 1084 /datasets/sopdeffo/face-verification-bins -> ['agedb_30.bin', 'calfw.bin', 'cfp_ff.bin', 'cfp_fp.bin', 'cplfw.bin', 'lfw.bin', 'sllfw.bin', 'talfw.bin']
+1135.5s 1085 /datasets/vincent019652 -> ['insightface']
+1135.5s 1086 /datasets/vincent019652/insightface -> ['inswapper_128.onnx', 'models']
+1135.5s 1087 /datasets/vincent019652/insightface/models -> ['antelopev2']
+1135.5s 1088 /datasets/hearfool -> ['vggface2']
+1135.5s 1089 [v18] RUN_V17_EXTRAS = False -> cout de calcul et jeux externes v17 non relances.
+1135.7s 1090 [v18] RUN_V18 = False -> bloc v18 non relance.
+1135.9s 1091 [v19] datasets attaches :
+1135.9s 1092 * /kaggle/input/datasets
+1135.9s 1093 /datasets -> ['hearfool', 'jessicali9530', 'sopdeffo', 'vincent019652']
+1135.9s 1094 /datasets/jessicali9530 -> ['celeba-dataset', 'lfw-dataset']
+1135.9s 1095 /datasets/sopdeffo -> ['checkpoints-fusota', 'face-verification-bins']
+1135.9s 1096 /datasets/sopdeffo/face-verification-bins -> ['agedb_30.bin', 'calfw.bin', 'cfp_ff.bin', 'cfp_fp.bin', 'cplfw.bin', 'lfw.bin', 'sllfw.bin', 'talfw.bin']
+1135.9s 1097 /datasets/vincent019652 -> ['insightface']
+1135.9s 1098 /datasets/vincent019652/insightface -> ['inswapper_128.onnx', 'models']
+1135.9s 1099 /datasets/vincent019652/insightface/models -> ['antelopev2']
+1135.9s 1100 /datasets/hearfool -> ['vggface2']
+1135.9s 1101 
+1135.9s 1102 ==============================================================================
+1135.9s 1103 ===== [v19] A  entrainement des graines s1 (existante), s2, s3 de DnCNN/NAFNet a 224 px =====
+1135.9s 1104 ==============================================================================
+1149.8s 1105 [v18] CelebA 224 : 10000/37000 (13s)
+1161.7s 1106 [v18] CelebA 224 : 20000/37000 (25s)
+1173.8s 1107 [v18] CelebA 224 : 30000/37000 (37s)
+1182.2s 1108 [v18] CelebA 224 pret : 37000 images, 5.57 Go, 45s
+1182.2s 1109 
+1182.2s 1110 [v19] entrainement dncnn graine s1 (tag dncnn)
+1182.2s 1111 (checkpoint 'dncnn224_best.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+1182.2s 1112 (checkpoint 'dncnn224_done.json' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+1182.2s 1113 [v18:dncnn224] entrainement deja termine -> poids charges (/kaggle/working/outputs/dncnn224_best.pth).
+1182.6s 1114 
+1182.6s 1115 [v19] entrainement nafnet graine s1 (tag nafnet)
+1182.6s 1116 (checkpoint 'nafnet224_best.pth' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+1182.6s 1117 (checkpoint 'nafnet224_done.json' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+1182.6s 1118 [v18:nafnet224] entrainement deja termine -> poids charges (/kaggle/working/outputs/nafnet224_best.pth).
+1182.8s 1119 
+1182.8s 1120 [v19] entrainement dncnn graine s2 (tag dncnn_s2)
+1185.2s 1121 [v18:dncnn_s2224] PSNR val : bruit 17.06 dB | median 3x3 27.27 dB
+1538.9s 1122 [v18:dncnn_s2224] epoch 1/16 (354s) | loss 0.0321 | PSNR val 25.58 dB
+1889.9s 1123 [v18:dncnn_s2224] epoch 2/16 (351s) | loss 0.0067 | PSNR val 28.93 dB
+2242.7s 1124 [v18:dncnn_s2224] epoch 3/16 (353s) | loss 0.0045 | PSNR val 27.38 dB
+2593.3s 1125 [v18:dncnn_s2224] epoch 4/16 (351s) | loss 0.0027 | PSNR val 32.31 dB
+2946.2s 1126 [v18:dncnn_s2224] epoch 5/16 (353s) | loss 0.0017 | PSNR val 32.57 dB
+3299.1s 1127 [v18:dncnn_s2224] epoch 6/16 (353s) | loss 0.0017 | PSNR val 33.16 dB
+3651.6s 1128 [v18:dncnn_s2224] epoch 7/16 (352s) | loss 0.0014 | PSNR val 34.23 dB
+4004.3s 1129 [v18:dncnn_s2224] epoch 8/16 (353s) | loss 0.0013 | PSNR val 35.01 dB
+4358.8s 1130 [v18:dncnn_s2224] epoch 9/16 (354s) | loss 0.0012 | PSNR val 35.45 dB
+4712.3s 1131 [v18:dncnn_s2224] epoch 10/16 (354s) | loss 0.0012 | PSNR val 34.62 dB
+5066.9s 1132 [v18:dncnn_s2224] epoch 11/16 (355s) | loss 0.0012 | PSNR val 36.08 dB
+5422.4s 1133 [v18:dncnn_s2224] epoch 12/16 (355s) | loss 0.0010 | PSNR val 35.15 dB
+5778.5s 1134 [v18:dncnn_s2224] epoch 13/16 (356s) | loss 0.0010 | PSNR val 34.88 dB
+6134.5s 1135 [v18:dncnn_s2224] epoch 14/16 (356s) | loss 0.0010 | PSNR val 36.14 dB
+6490.4s 1136 [v18:dncnn_s2224] epoch 15/16 (356s) | loss 0.0009 | PSNR val 36.41 dB
+6846.2s 1137 [v18:dncnn_s2224] epoch 16/16 (356s) | loss 0.0009 | PSNR val 36.16 dB
+6846.4s 1138 
+6846.4s 1139 [v19] entrainement nafnet graine s2 (tag nafnet_s2)
+6848.8s 1140 [v18:nafnet_s2224] PSNR val : bruit 17.06 dB | median 3x3 27.27 dB
+7188.7s 1141 [v18:nafnet_s2224] epoch 1/16 (340s) | loss 0.0673 | PSNR val 28.58 dB
+7505.2s 1142 [v18:nafnet_s2224] epoch 2/16 (316s) | loss 0.0411 | PSNR val 29.12 dB
+7820.4s 1143 [v18:nafnet_s2224] epoch 3/16 (315s) | loss 0.0358 | PSNR val 29.76 dB
+8136.4s 1144 [v18:nafnet_s2224] epoch 4/16 (316s) | loss 0.0323 | PSNR val 30.25 dB
+8452.9s 1145 [v18:nafnet_s2224] epoch 5/16 (316s) | loss 0.0303 | PSNR val 30.42 dB
+8769.4s 1146 [v18:nafnet_s2224] epoch 6/16 (316s) | loss 0.0289 | PSNR val 30.50 dB
+9086.2s 1147 [v18:nafnet_s2224] epoch 7/16 (317s) | loss 0.0280 | PSNR val 30.17 dB
+9402.1s 1148 [v18:nafnet_s2224] epoch 8/16 (316s) | loss 0.0273 | PSNR val 30.69 dB
+9718.5s 1149 [v18:nafnet_s2224] epoch 9/16 (316s) | loss 0.0267 | PSNR val 30.92 dB
+10034.7s 1150 [v18:nafnet_s2224] epoch 10/16 (316s) | loss 0.0263 | PSNR val 31.19 dB
+10351.5s 1151 [v18:nafnet_s2224] epoch 11/16 (317s) | loss 0.0258 | PSNR val 31.52 dB
+10666.0s 1152 [v18:nafnet_s2224] epoch 12/16 (315s) | loss 0.0255 | PSNR val 31.64 dB
+10982.2s 1153 [v18:nafnet_s2224] epoch 13/16 (316s) | loss 0.0251 | PSNR val 31.18 dB
+11298.7s 1154 [v18:nafnet_s2224] epoch 14/16 (317s) | loss 0.0248 | PSNR val 31.32 dB
+11613.7s 1155 [v18:nafnet_s2224] epoch 15/16 (315s) | loss 0.0246 | PSNR val 31.69 dB
+11927.6s 1156 [v18:nafnet_s2224] epoch 16/16 (314s) | loss 0.0244 | PSNR val 31.51 dB
+11927.9s 1157 
+11927.9s 1158 [v19] entrainement dncnn graine s3 (tag dncnn_s3)
+11930.3s 1159 [v18:dncnn_s3224] PSNR val : bruit 17.06 dB | median 3x3 27.27 dB
+12280.0s 1160 [v18:dncnn_s3224] epoch 1/16 (350s) | loss 0.0234 | PSNR val 27.36 dB
+12632.1s 1161 [v18:dncnn_s3224] epoch 2/16 (352s) | loss 0.0055 | PSNR val 30.00 dB
+12986.5s 1162 [v18:dncnn_s3224] epoch 3/16 (354s) | loss 0.0025 | PSNR val 31.07 dB
+13341.2s 1163 [v18:dncnn_s3224] epoch 4/16 (355s) | loss 0.0017 | PSNR val 33.91 dB
+13695.9s 1164 [v18:dncnn_s3224] epoch 5/16 (355s) | loss 0.0015 | PSNR val 33.17 dB
+14052.8s 1165 [v18:dncnn_s3224] epoch 6/16 (357s) | loss 0.0013 | PSNR val 34.31 dB
+14410.1s 1166 [v18:dncnn_s3224] epoch 7/16 (357s) | loss 0.0012 | PSNR val 33.69 dB
+14767.7s 1167 [v18:dncnn_s3224] epoch 8/16 (358s) | loss 0.0011 | PSNR val 35.22 dB
+15126.0s 1168 [v18:dncnn_s3224] epoch 9/16 (358s) | loss 0.0011 | PSNR val 35.10 dB
+15482.4s 1169 [v18:dncnn_s3224] epoch 10/16 (356s) | loss 0.0011 | PSNR val 33.48 dB
+15840.6s 1170 [v18:dncnn_s3224] epoch 11/16 (358s) | loss 0.0010 | PSNR val 35.94 dB
+16199.7s 1171 [v18:dncnn_s3224] epoch 12/16 (359s) | loss 0.0012 | PSNR val 36.33 dB
+16556.6s 1172 [v18:dncnn_s3224] epoch 13/16 (357s) | loss 0.0010 | PSNR val 36.30 dB
+16912.8s 1173 [v18:dncnn_s3224] epoch 14/16 (356s) | loss 0.0009 | PSNR val 36.56 dB
+17269.0s 1174 [v18:dncnn_s3224] epoch 15/16 (356s) | loss 0.0009 | PSNR val 35.35 dB
+17622.6s 1175 [v18:dncnn_s3224] epoch 16/16 (354s) | loss 0.0040 | PSNR val 28.38 dB
+17622.8s 1176 
+17622.8s 1177 [v19] entrainement nafnet graine s3 (tag nafnet_s3)
+17625.2s 1178 [v18:nafnet_s3224] PSNR val : bruit 17.06 dB | median 3x3 27.27 dB
+17939.1s 1179 [v18:nafnet_s3224] epoch 1/16 (314s) | loss 0.0667 | PSNR val 28.59 dB
+18256.1s 1180 [v18:nafnet_s3224] epoch 2/16 (317s) | loss 0.0422 | PSNR val 29.26 dB
+18571.6s 1181 [v18:nafnet_s3224] epoch 3/16 (316s) | loss 0.0372 | PSNR val 29.86 dB
+18888.2s 1182 [v18:nafnet_s3224] epoch 4/16 (317s) | loss 0.0341 | PSNR val 29.90 dB
+19204.6s 1183 [v18:nafnet_s3224] epoch 5/16 (316s) | loss 0.0319 | PSNR val 30.57 dB
+19520.9s 1184 [v18:nafnet_s3224] epoch 6/16 (316s) | loss 0.0301 | PSNR val 30.12 dB
+19836.9s 1185 [v18:nafnet_s3224] epoch 7/16 (316s) | loss 0.0289 | PSNR val 30.34 dB
+20152.7s 1186 [v18:nafnet_s3224] epoch 8/16 (316s) | loss 0.0280 | PSNR val 30.69 dB
+20468.7s 1187 [v18:nafnet_s3224] epoch 9/16 (316s) | loss 0.0272 | PSNR val 30.86 dB
+20783.5s 1188 [v18:nafnet_s3224] epoch 10/16 (315s) | loss 0.0266 | PSNR val 30.73 dB
+21097.9s 1189 [v18:nafnet_s3224] epoch 11/16 (314s) | loss 0.0262 | PSNR val 31.15 dB
+21412.1s 1190 [v18:nafnet_s3224] epoch 12/16 (314s) | loss 0.0256 | PSNR val 31.21 dB
+21725.7s 1191 [v18:nafnet_s3224] epoch 13/16 (314s) | loss 0.0254 | PSNR val 31.12 dB
+22042.1s 1192 [v18:nafnet_s3224] epoch 14/16 (316s) | loss 0.0250 | PSNR val 31.46 dB
+22356.3s 1193 [v18:nafnet_s3224] epoch 15/16 (314s) | loss 0.0248 | PSNR val 31.82 dB
+22670.9s 1194 [v18:nafnet_s3224] epoch 16/16 (315s) | loss 0.0244 | PSNR val 31.90 dB
+22671.8s 1195 [v19] bloc termine en 358.9 min
+22671.8s 1196 
+22671.8s 1197 ==============================================================================
+22671.8s 1198 ===== [v19] B  evaluation LFW : 3 reconnaisseurs x 3 graines de bruit x 3 graines d'entrainement =====
+22671.8s 1199 ==============================================================================
+22671.8s 1200 Colonnes pairs.csv detectees : ['name', 'imagenum1', 'imagenum2', 'Unnamed: 3']
+22672.1s 1201 6000 paires LFW chargees (3000 genuines / 3000 impostrices)
+22699.7s 1202 [frozen] LFW : 6000 paires, 7701 images uniques, 0 paires ignorees, 3131 groupes (identite de la 1re image).
+22772.4s 1203 [frozen:vggface2] poids telecharges (facenet-pytorch).
+22772.4s 1204 
+22772.4s 1205 [v19:vggface2] FaceNet InceptionResnetV1 (VGGFace2, pre-entraine)
+22772.4s 1206 (checkpoint 'v18_main_vggface2.npz' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+22934.9s 1207 [v19:vggface2][bruit 2026] n224_dncnn_s2@2026 AUC 0.9921 | 162s
+23031.9s 1208 [v19:vggface2][bruit 2026] n224_nafnet_s2@2026 AUC 0.9916 | 97s
+23193.1s 1209 [v19:vggface2][bruit 2026] n224_dncnn_s3@2026 AUC 0.9921 | 161s
+23288.8s 1210 [v19:vggface2][bruit 2026] n224_nafnet_s3@2026 AUC 0.9915 | 96s
+23298.6s 1211 [v19:vggface2][bruit 2027] clean@2027       AUC 0.9926 | 10s
+23309.0s 1212 [v19:vggface2][bruit 2027] noisy@2027       AUC 0.9861 | 10s
+23335.8s 1213 [v19:vggface2][bruit 2027] med3_224@2027    AUC 0.9913 | 27s
+23495.4s 1214 [v19:vggface2][bruit 2027] n224_dncnn_s1@2027 AUC 0.9920 | 160s
+23591.1s 1215 [v19:vggface2][bruit 2027] n224_nafnet_s1@2027 AUC 0.9917 | 96s
+23750.0s 1216 [v19:vggface2][bruit 2027] n224_dncnn_s2@2027 AUC 0.9920 | 159s
+23845.2s 1217 [v19:vggface2][bruit 2027] n224_nafnet_s2@2027 AUC 0.9918 | 95s
+24004.8s 1218 [v19:vggface2][bruit 2027] n224_dncnn_s3@2027 AUC 0.9922 | 160s
+24100.5s 1219 [v19:vggface2][bruit 2027] n224_nafnet_s3@2027 AUC 0.9916 | 96s
+24110.3s 1220 [v19:vggface2][bruit 2028] clean@2028       AUC 0.9926 | 10s
+24120.6s 1221 [v19:vggface2][bruit 2028] noisy@2028       AUC 0.9855 | 10s
+24147.4s 1222 [v19:vggface2][bruit 2028] med3_224@2028    AUC 0.9909 | 27s
+24307.2s 1223 [v19:vggface2][bruit 2028] n224_dncnn_s1@2028 AUC 0.9919 | 160s
+24403.0s 1224 [v19:vggface2][bruit 2028] n224_nafnet_s1@2028 AUC 0.9915 | 96s
+24561.2s 1225 [v19:vggface2][bruit 2028] n224_dncnn_s2@2028 AUC 0.9919 | 158s
+24657.3s 1226 [v19:vggface2][bruit 2028] n224_nafnet_s2@2028 AUC 0.9916 | 96s
+24816.7s 1227 [v19:vggface2][bruit 2028] n224_dncnn_s3@2028 AUC 0.9920 | 159s
+24913.1s 1228 [v19:vggface2][bruit 2028] n224_nafnet_s3@2028 AUC 0.9912 | 96s
+24913.1s 1229 
+24913.1s 1230 [v19:vggface2] AUC LFW (moyenne sur graines ; sd = ecart-type entre graines d'ENTRAINEMENT)
+24913.1s 1231 arch  n_train_seeds  AUC_mean  AUC_sd_train_seeds  AUC_min  AUC_max
+24913.1s 1232 dncnn              3    0.9920              0.0001   0.9919   0.9922
+24913.1s 1233 nafnet              3    0.9916              0.0001   0.9912   0.9918
+24913.1s 1234 clean              0    0.9926                 NaN   0.9926   0.9926
+24913.1s 1235 noisy              0    0.9856                 NaN   0.9852   0.9861
+24913.1s 1236 med3_224              0    0.9911                 NaN   0.9909   0.9913
+24913.1s 1237 
+24913.1s 1238 [v19:vggface2] difference mediane - reseau (negatif = reseau meilleur), par modele, sur 3 graines de bruit
+24913.1s 1239 mean     min     max  count  n_net_better_holm  n_med_better_holm
+24913.1s 1240 model
+24913.1s 1241 dncnn_s1  -0.0010 -0.0011 -0.0007      3                3.0                0.0
+24913.1s 1242 dncnn_s2  -0.0009 -0.0011 -0.0007      3                3.0                0.0
+24913.1s 1243 dncnn_s3  -0.0010 -0.0011 -0.0009      3                3.0                0.0
+24913.1s 1244 nafnet_s1 -0.0005 -0.0006 -0.0004      3                0.0                0.0
+24913.1s 1245 nafnet_s2 -0.0006 -0.0007 -0.0004      3                1.0                0.0
+24913.1s 1246 nafnet_s3 -0.0004 -0.0006 -0.0003      3                0.0                0.0
+24966.8s 1247 [frozen:casia] poids telecharges (facenet-pytorch).
+24966.8s 1248 
+24966.8s 1249 [v19:casia] FaceNet InceptionResnetV1 (CASIA-WebFace, pre-entraine)
+24966.8s 1250 (checkpoint 'v18_main_casia.npz' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+25125.6s 1251 [v19:casia][bruit 2026] n224_dncnn_s2@2026 AUC 0.8470 | 159s
+25221.7s 1252 [v19:casia][bruit 2026] n224_nafnet_s2@2026 AUC 0.8472 | 96s
+25381.8s 1253 [v19:casia][bruit 2026] n224_dncnn_s3@2026 AUC 0.8465 | 160s
+25477.5s 1254 [v19:casia][bruit 2026] n224_nafnet_s3@2026 AUC 0.8470 | 96s
+25487.3s 1255 [v19:casia][bruit 2027] clean@2027       AUC 0.8543 | 10s
+25497.7s 1256 [v19:casia][bruit 2027] noisy@2027       AUC 0.7728 | 10s
+25524.5s 1257 [v19:casia][bruit 2027] med3_224@2027    AUC 0.8354 | 27s
+25684.4s 1258 [v19:casia][bruit 2027] n224_dncnn_s1@2027 AUC 0.8461 | 160s
+25780.5s 1259 [v19:casia][bruit 2027] n224_nafnet_s1@2027 AUC 0.8464 | 96s
+25938.6s 1260 [v19:casia][bruit 2027] n224_dncnn_s2@2027 AUC 0.8463 | 158s
+26034.8s 1261 [v19:casia][bruit 2027] n224_nafnet_s2@2027 AUC 0.8474 | 96s
+26194.1s 1262 [v19:casia][bruit 2027] n224_dncnn_s3@2027 AUC 0.8468 | 159s
+26290.2s 1263 [v19:casia][bruit 2027] n224_nafnet_s3@2027 AUC 0.8481 | 96s
+26300.0s 1264 [v19:casia][bruit 2028] clean@2028       AUC 0.8543 | 10s
+26310.3s 1265 [v19:casia][bruit 2028] noisy@2028       AUC 0.7763 | 10s
+26337.1s 1266 [v19:casia][bruit 2028] med3_224@2028    AUC 0.8358 | 27s
+26496.8s 1267 [v19:casia][bruit 2028] n224_dncnn_s1@2028 AUC 0.8461 | 160s
+26592.8s 1268 [v19:casia][bruit 2028] n224_nafnet_s1@2028 AUC 0.8453 | 96s
+26751.4s 1269 [v19:casia][bruit 2028] n224_dncnn_s2@2028 AUC 0.8466 | 159s
+26847.2s 1270 [v19:casia][bruit 2028] n224_nafnet_s2@2028 AUC 0.8455 | 96s
+27006.1s 1271 [v19:casia][bruit 2028] n224_dncnn_s3@2028 AUC 0.8471 | 159s
+27102.5s 1272 [v19:casia][bruit 2028] n224_nafnet_s3@2028 AUC 0.8469 | 96s
+27102.5s 1273 
+27102.5s 1274 [v19:casia] AUC LFW (moyenne sur graines ; sd = ecart-type entre graines d'ENTRAINEMENT)
+27102.5s 1275 arch  n_train_seeds  AUC_mean  AUC_sd_train_seeds  AUC_min  AUC_max
+27102.5s 1276 dncnn              3    0.8465              0.0004   0.8459   0.8471
+27102.5s 1277 nafnet              3    0.8466              0.0007   0.8453   0.8481
+27102.5s 1278 clean              0    0.8543                 NaN   0.8543   0.8543
+27102.5s 1279 noisy              0    0.7741                 NaN   0.7728   0.7763
+27102.5s 1280 med3_224              0    0.8354                 NaN   0.8351   0.8358
+27102.5s 1281 
+27102.5s 1282 [v19:casia] difference mediane - reseau (negatif = reseau meilleur), par modele, sur 3 graines de bruit
+27102.5s 1283 mean     min     max  count  n_net_better_holm  n_med_better_holm
+27102.5s 1284 model
+27102.5s 1285 dncnn_s1  -0.0106 -0.0108 -0.0103      3                  3                0.0
+27102.5s 1286 dncnn_s2  -0.0112 -0.0118 -0.0108      3                  3                0.0
+27102.5s 1287 dncnn_s3  -0.0113 -0.0114 -0.0113      3                  3                0.0
+27102.5s 1288 nafnet_s1 -0.0105 -0.0110 -0.0096      3                  3                0.0
+27102.5s 1289 nafnet_s2 -0.0112 -0.0120 -0.0097      3                  3                0.0
+27102.5s 1290 nafnet_s3 -0.0119 -0.0127 -0.0112      3                  3                0.0
+27105.6s 1291 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 81.0/81.0 kB 1.3 MB/s eta 0:00:00
+27105.8s 1292 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 81.0/81.0 kB 1.3 MB/s eta 0:00:00
+27106.0s 1293 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 27.8/27.8 MB 60.0 MB/s eta 0:00:00
+27106.2s 1294 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 27.8/27.8 MB 60.0 MB/s eta 0:00:00
+27116.4s 1295 [frozen:arcface_r100] controle de conversion : cosinus min torch/onnxruntime = 1.00000
+27116.4s 1296 [frozen:arcface_r100] ArcFace IResNet (glintr100.onnx, InsightFace) charge via onnx2torch (cuda).
+27120.8s 1297 [frozen:arcface_r100] vitesse : 128 images en 4.4 s
+27120.8s 1298 
+27120.8s 1299 [v19:arcface_r100] ArcFace IResNet (glintr100.onnx, InsightFace)
+27120.8s 1300 (checkpoint 'v18_main_arcface_r100.npz' recopie depuis la reprise vers cette session -> restera inclus dans la prochaine 'New Version' du dataset)
+27310.2s 1301 [v19:arcface_r100][bruit 2026] n224_dncnn_s2@2026 AUC 0.9580 | 189s
+27435.4s 1302 [v19:arcface_r100][bruit 2026] n224_nafnet_s2@2026 AUC 0.9582 | 125s
+27625.2s 1303 [v19:arcface_r100][bruit 2026] n224_dncnn_s3@2026 AUC 0.9585 | 190s
+27749.9s 1304 [v19:arcface_r100][bruit 2026] n224_nafnet_s3@2026 AUC 0.9586 | 125s
+27789.0s 1305 [v19:arcface_r100][bruit 2027] clean@2027       AUC 0.9649 | 39s
+27828.2s 1306 [v19:arcface_r100][bruit 2027] noisy@2027       AUC 0.9279 | 39s
+27884.1s 1307 [v19:arcface_r100][bruit 2027] med3_224@2027    AUC 0.9533 | 56s
+28073.5s 1308 [v19:arcface_r100][bruit 2027] n224_dncnn_s1@2027 AUC 0.9583 | 189s
+28197.8s 1309 [v19:arcface_r100][bruit 2027] n224_nafnet_s1@2027 AUC 0.9579 | 124s
+28385.6s 1310 [v19:arcface_r100][bruit 2027] n224_dncnn_s2@2027 AUC 0.9584 | 188s
+28510.8s 1311 [v19:arcface_r100][bruit 2027] n224_nafnet_s2@2027 AUC 0.9580 | 125s
+28700.0s 1312 [v19:arcface_r100][bruit 2027] n224_dncnn_s3@2027 AUC 0.9589 | 189s
+28825.1s 1313 [v19:arcface_r100][bruit 2027] n224_nafnet_s3@2027 AUC 0.9585 | 125s
+28863.9s 1314 [v19:arcface_r100][bruit 2028] clean@2028       AUC 0.9649 | 39s
+28903.1s 1315 [v19:arcface_r100][bruit 2028] noisy@2028       AUC 0.9240 | 39s
+28959.1s 1316 [v19:arcface_r100][bruit 2028] med3_224@2028    AUC 0.9534 | 56s
+29148.2s 1317 [v19:arcface_r100][bruit 2028] n224_dncnn_s1@2028 AUC 0.9585 | 189s
+29273.7s 1318 [v19:arcface_r100][bruit 2028] n224_nafnet_s1@2028 AUC 0.9584 | 125s
+29460.3s 1319 [v19:arcface_r100][bruit 2028] n224_dncnn_s2@2028 AUC 0.9583 | 187s
+29585.2s 1320 [v19:arcface_r100][bruit 2028] n224_nafnet_s2@2028 AUC 0.9587 | 125s
+29775.3s 1321 [v19:arcface_r100][bruit 2028] n224_dncnn_s3@2028 AUC 0.9591 | 190s
+29900.5s 1322 [v19:arcface_r100][bruit 2028] n224_nafnet_s3@2028 AUC 0.9586 | 125s
+29900.5s 1323 
+29900.5s 1324 [v19:arcface_r100] AUC LFW (moyenne sur graines ; sd = ecart-type entre graines d'ENTRAINEMENT)
+29900.5s 1325 arch  n_train_seeds  AUC_mean  AUC_sd_train_seeds  AUC_min  AUC_max
+29900.5s 1326 dncnn              3    0.9585              0.0003   0.9580   0.9591
+29900.5s 1327 nafnet              3    0.9583              0.0003   0.9578   0.9587
+29900.5s 1328 clean              0    0.9649                 NaN   0.9649   0.9649
+29900.5s 1329 noisy              0    0.9258                 NaN   0.9240   0.9279
+29900.5s 1330 med3_224              0    0.9533                 NaN   0.9533   0.9534
+29900.5s 1331 
+29900.5s 1332 [v19:arcface_r100] difference mediane - reseau (negatif = reseau meilleur), par modele, sur 3 graines de bruit
+29900.5s 1333 mean     min     max  count  n_net_better_holm  n_med_better_holm
+29900.5s 1334 model
+29900.5s 1335 dncnn_s1  -0.0051 -0.0051 -0.0051      3                  3                0.0
+29900.5s 1336 dncnn_s2  -0.0049 -0.0052 -0.0047      3                  3                0.0
+29900.5s 1337 dncnn_s3  -0.0055 -0.0057 -0.0052      3                  3                0.0
+29900.5s 1338 nafnet_s1 -0.0047 -0.0049 -0.0046      3                  3                0.0
+29900.5s 1339 nafnet_s2 -0.0050 -0.0053 -0.0047      3                  3                0.0
+29900.5s 1340 nafnet_s3 -0.0053 -0.0053 -0.0052      3                  3                0.0
+29900.5s 1341 [v19] bloc termine en 120.5 min
+29900.5s 1342 
+29900.5s 1343 [v19] termine -> v19_*.csv et v19_*.npz dans /kaggle/working/outputs
+29905.8s 1344 /usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+29905.8s 1345 cells[i][c] = re.sub('\\\\\|', '|', cell)
+29905.9s 1346 /usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+29905.9s 1347 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+29906.5s 1348 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+29906.9s 1349 [NbConvertApp] Writing 610429 bytes to __notebook__.ipynb
+29909.1s 1350 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+29911.1s 1351 [NbConvertApp] Writing 2014516 bytes to __results__.html

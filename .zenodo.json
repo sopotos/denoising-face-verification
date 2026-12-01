@@ -1,0 +1,34 @@
+{
+  "title": "Code, logs and results for: When Does Denoising Help Face Verification? A Controlled Study Under Mixed Noise and Resolution Loss",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "description": "<p>Code, Kaggle notebook, full run logs, parsed result tables and figures accompanying the article <em>When Does Denoising Help Face Verification? A Controlled Study Under Mixed Noise and Resolution Loss</em>. The study compares DnCNN and NAFNet denoisers with a validated median filter in front of three frozen face recognizers (FaceNet-VGGFace2, FaceNet-CASIA-WebFace, ArcFace IResNet-100) on LFW, CFP-FP, AgeDB-30, CPLFW and TALFW. Datasets are not redistributed.</p>",
+  "creators": [
+    {
+      "name": "Sop Deffo, Lionel Landry",
+      "affiliation": "University of Buea, Cameroon",
+      "orcid": "0000-0002-1160-0904"
+    },
+    {
+      "name": "Zebaze Tsague, Aline",
+      "affiliation": "University of Buea, Cameroon"
+    },
+    {
+      "name": "Gamuah Padjinou, Ryane Joy",
+      "affiliation": "University of Buea, Cameroon"
+    },
+    {
+      "name": "Tagne Fute, Elie",
+      "affiliation": "University of Buea, Cameroon"
+    }
+  ],
+  "keywords": [
+    "face verification",
+    "image denoising",
+    "frozen recognizers",
+    "robustness",
+    "biometrics"
+  ],
+  "language": "eng"
+}

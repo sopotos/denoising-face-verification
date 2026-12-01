@@ -1,0 +1,16 @@
+# The experiments ran on Kaggle (Python 3.12, one NVIDIA T4). torch/torchvision are the Kaggle-preinstalled builds.
+# Versions below are minimums; pin them to the versions printed at the top of logs/run_v19_training_seeds.log if you need exact reproduction.
+torch
+torchvision
+facenet-pytorch
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+opencv-python
+pillow
+onnx
+onnx2torch
+onnxruntime
+bm3d
