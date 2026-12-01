@@ -18,4 +18,4 @@ authors:
   - family-names: "Tagne Fute"
     given-names: "Elie"
     affiliation: "University of Buea and University of Dschang, Cameroon"
-repository-code: "https://github.com/<GITHUB_USER>/denoising-face-verification"
+repository-code: "https://github.com/sopotos/denoising-face-verification"
